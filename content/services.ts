@@ -427,6 +427,93 @@ export const services = [
     ),
     [0, 1],
   ),
+  service(
+    'black-magic',
+    p('Black Magic & Negative Energy Guidance', 'బ్లాక్ మ్యాజిక్ – చేతబడులు, క్షుద్ర ప్రయోగాల భయం'),
+    p(
+      'Worried about black magic, evil eye, sudden business hurdles or constant unrest at home? Get traditional horoscope analysis and puja remedies.',
+      'చేతబడి భయం, కుటుంబంలో మనశ్శాంతి లోపం, వ్యాపార ఆటంకాలు, దిష్టి దోషాలపై సంప్రదాయ జాతక పరిశీలన, పూజా పరిహార సూచనలు.',
+    ),
+    p(
+      'Fear of negative influences, drishti or unexplained disturbances at home and work can cause deep distress. A calm Vedic chart review examines planetary periods and suggests traditional protective prayers.',
+      'ఎవరో చేతబడి చేశారేమోనన్న భయం, ఇంట్లో మనశ్శాంతి లేకపోవడం, దిష్టి దోషాల ఆందోళన కలిగినప్పుడు సంప్రదాయ జ్యోతిష్య పద్ధతుల్లో జాతక పరిశీలన మరియు పూజా పరిహార సూచనలు అందిస్తాం.',
+    ),
+    p(
+      'Fear that someone may have cast black magic or negative influences|Frequent family problems and loss of peace of mind|Unexpected obstacles arising in business or work|Repeated arguments and misunderstandings at home|Worry about evil eye (drishti) or unseen doshas|Traditional Vedic horoscope review and puja remedy guidance',
+      'ఎవరో చేతబడి చేశారేమోనని భయం|కుటుంబంలో తరచుగా మనశ్శాంతి లేకుండా సమస్యలు|వ్యాపారంలో అనుకోని ఆటంకాలు|ఇంట్లో తరచుగా గొడవలు, మనస్పర్థలు|దిష్టి, దోషాలు ఉన్నాయేమోనని ఆందోళన|సంప్రదాయ జ్యోతిష్య పద్ధతుల్లో జాతక పరిశీలన, పూజా పరిహార సూచనలు',
+    ),
+    p(
+      'Bring your birth details and share the family or home concerns you are facing.',
+      'జన్మ వివరాలతో పాటు ఇంట్లో లేదా వ్యాపారంలో ఎదురవుతున్న సమస్యలు చెప్పండి.',
+    ),
+    p(
+      'How does Vedic astrology address fear of black magic or evil eye?',
+      'చేతబడి లేదా దిష్టి భయం ఉన్నప్పుడు జ్యోతిష్యంలో ఏం చూస్తారు?',
+    ),
+    p(
+      'We examine planetary transits, dashas and doshas in your birth chart and guide you with calm, traditional prayers and optional pujas.',
+      'జన్మ జాతకంలోని గ్రహ దశలు, గోచారాన్ని పరిశీలించి మనశ్శాంతి కోసం సంప్రదాయ ప్రార్థనలు, ఐచ్ఛిక పూజా పరిహారాలు సూచిస్తాం.',
+    ),
+    [12, 11],
+  ),
+  service(
+    'vehicle-accidents',
+    p('Vehicle Accidents & Travel Safety', 'తరచుగా వాహన ప్రమాదాలు – భద్రత'),
+    p(
+      'Facing frequent vehicle accidents in the family, unexpected trouble while driving or fear on the road? Review your chart for peace of mind and remedies.',
+      'కుటుంబంలో తరచుగా వాహన ప్రమాదాలు, వాహనం నడిపేటప్పుడు అనుకోని ఇబ్బందులు, ఆందోళనపై జాతక పరిశీలన, పూజా పరిహార సూచనలు.',
+    ),
+    p(
+      'Repeated road mishaps or anxiety while driving often prompt families to check Mars, Rahu and Ketu placements along with the fourth house and Vahana Puja traditions.',
+      'మీ కుటుంబంలో తరచుగా వాహన ప్రమాదాలు జరుగుతున్నా, వాహనం నడిపేటప్పుడు అనుకోని ఇబ్బందులు ఎదురవుతున్నా జాతకంలో గ్రహ స్థితి, దశలను పరిశీలించి సంప్రదాయ పరిహారాలు సూచిస్తాం.',
+    ),
+    p(
+      'Frequent vehicle accidents occurring in the family|Unexpected troubles or close calls while driving|Mental worry and fear of road accidents|Reviewing Mars, Rahu–Ketu and fourth-house placements|Checking Dasha transits before long journeys or buying a vehicle|Traditional Vahana Puja and protective prayer guidance',
+      'కుటుంబంలో తరచుగా వాహన ప్రమాదాలు జరగడం|వాహనం నడిపేటప్పుడు అనుకోని ఇబ్బందులు|ప్రమాదాల భయంతో మానసిక ఆందోళన|జాతకంలో కుజ, రాహు–కేతు, చతుర్థ భావ స్థితి|కొత్త వాహనం కొనుగోలు లేదా ప్రయాణాలకు శుభ సమయం|సంప్రదాయ వాహన పూజ మరియు శాంతి పరిహార సూచనలు',
+    ),
+    p(
+      'Bring birth details for the person driving or the vehicle purchase date if available.',
+      'వాహనం నడిపే వారి జన్మ వివరాలు లేదా వాహనం కొన్న తేదీ ఉంటే తీసుకురండి.',
+    ),
+    p(
+      'Can a horoscope reading guide us on Vahana Puja or travel timing?',
+      'వాహన పూజ లేదా ప్రయాణ సమయాల గురించి జాతకం ద్వారా తెలుసుకోవచ్చా?',
+    ),
+    p(
+      'Yes. We review relevant planetary periods and suggest traditional Vahana Puja practices alongside careful, alert driving.',
+      'అవును. గ్రహ దశలను పరిశీలించి వాహన పూజ, శుభ సమయాల గురించి సూచిస్తాం. జాగ్రత్తగా వాహనం నడపడం ఎల్లప్పుడూ ముఖ్యం.',
+    ),
+    [11, 10],
+  ),
+  service(
+    'real-estate',
+    p('Real Estate Problems & Vastu', 'రియల్ ఎస్టేట్ సమస్యలు మరియు వాస్తు'),
+    p(
+      'Facing real estate losses, stalled land deals, unsold plots or registration hurdles? Get horoscope, Vastu and muhurtham guidance for growth.',
+      'రియల్ ఎస్టేట్ నష్టాలు, చివరి నిమిషంలో ఆగే భూమి ఒప్పందాలు, ప్లాట్ల అమ్మకాల ఆటంకాలపై జాతకం, వాస్తు, ముహూర్త సూచనలు.',
+    ),
+    p(
+      'When finalized property deals fall through, buyers back out at the last moment, or registration and construction face repeated delays, a combined review of your birth chart, land Vastu and auspicious Muhurtham helps clarify next steps.',
+      'రియల్ ఎస్టేట్ వ్యాపారంలో నష్టాలు, కుదిరిన ఒప్పందాలు చివరి నిమిషంలో ఆగిపోవడం, అమ్మకాలు, రిజిస్ట్రేషన్ ఆటంకాలు ఎదురైనప్పుడు వ్యాపారాభివృద్ధి కోసం జాతక పరిశీలన, వాస్తు మరియు సంప్రదాయ పూజా పరిహార సూచనలు అందిస్తాం.',
+    ),
+    p(
+      'Losses in your real estate or property business|Finalized land deals stalling at the last minute|Plots and land not selling as expected|Buyers stepping back at the final stage|Obstacles in buying, selling or land registration|Vastu and auspicious Muhurtham to begin construction and grow',
+      'రియల్ ఎస్టేట్ వ్యాపారంలో నష్టాలు|కుదిరిన భూమి ఒప్పందాలు చివరి నిమిషంలో ఆగిపోవడం|ప్లాట్లు, భూములు అమ్మకాలు జరగకపోవడం|కొనుగోలుదారులు చివరి సమయంలో వెనక్కి వెళ్లడం|భూమి కొనుగోలు, అమ్మకం, రిజిస్ట్రేషన్ ఆటంకాలు|నిర్మాణ పనులకు వాస్తు, శుభ ముహూర్తం మరియు వ్యాపారాభివృద్ధి సూచనలు',
+    ),
+    p(
+      'Bring your birth details and any plot layout, direction notes or target dates.',
+      'మీ జన్మ వివరాలతో పాటు స్థలం ప్లాన్, దిశలు లేదా అనుకున్న తేదీలు తీసుకురండి.',
+    ),
+    p(
+      'Should I check both my birth chart and plot Vastu for real estate?',
+      'రియల్ ఎస్టేట్ విషయంలో జాతకం, వాస్తు రెండూ చూడాలా?',
+    ),
+    p(
+      'Yes. Checking your chart alongside plot directions, registration timing and Muhurtham gives a clear view of both business timing and property layout.',
+      'అవును. జాతక దశలతో పాటు స్థలం వాస్తు, రిజిస్ట్రేషన్, నిర్మాణ ముహూర్తాలను కలిపి పరిశీలించడం ఉపయోగకరంగా ఉంటుంది.',
+    ),
+    [5, 9],
+  ),
 ]
 export type Service = (typeof services)[number]
 

@@ -11,6 +11,7 @@ import {
   monthly,
   periods,
   practice,
+  yearlyHoroscopes,
 } from '@/content/signs'
 import { siteRoot, business, type Lang } from '@/lib/business'
 import Image from 'next/image'
@@ -37,6 +38,13 @@ export function Signs({ l, full = false }: { l: Lang; full?: boolean }) {
     window.addEventListener('hashchange', read)
     return () => window.removeEventListener('hashchange', read)
   }, [full])
+
+  const year = yearlyHoroscopes[sign]
+  const colorLabel = l === 'en' ? 'Suitable Color' : 'అనుకూల రంగు'
+  const suitableLabel = l === 'en' ? 'Suitable Things' : 'అనుకూల అంశాలు'
+  const dayLabel = l === 'en' ? 'Favorable Day' : 'శుభ దినం'
+  const numbersLabel = l === 'en' ? 'Lucky Numbers' : 'అదృష్ట సంఖ్యలు'
+
   return (
     <>
       <div className="signs">
@@ -53,7 +61,7 @@ export function Signs({ l, full = false }: { l: Lang; full?: boolean }) {
               }}
             >
               {symbol(i)}
-              {name[l]}
+              <span>{name[l]}</span>
             </button>
           ) : (
             <Link key={i} href={siteRoot(l) + '/horoscope' + hash}>
@@ -65,11 +73,47 @@ export function Signs({ l, full = false }: { l: Lang; full?: boolean }) {
       </div>
       {full && (
         <section id="reading" className="paper mt-8" aria-live="polite">
-          <h2>{signs[sign][l]}</h2>
-          <div className="eyebrow">
-            {elements[sign % 4][l]} · {qualities[sign % 3][l]}
+          <div className="readingHeader">
+            {symbol(sign)}
+            <div>
+              <h2>{signs[sign][l]}</h2>
+              <div className="eyebrow">
+                {elements[sign % 4][l]} · {qualities[sign % 3][l]} · {year.theme[l]}
+              </div>
+            </div>
           </div>
           <p>{profiles[sign][l]}</p>
+          <div className="yearPredictionBox">
+            <h3>
+              {l === 'en' ? 'This Year’s Horoscope Prediction' : 'ఈ ఏడాది రాశి ఫలాలు'}
+            </h3>
+            <p>{year.outlook[l]}</p>
+            <dl className="yearDetails">
+              <div>
+                <dt>{colorLabel}</dt>
+                <dd>
+                  <span
+                    className="colorDot"
+                    style={{ backgroundColor: year.colorHex }}
+                    aria-hidden="true"
+                  />
+                  {year.color[l]}
+                </dd>
+              </div>
+              <div>
+                <dt>{suitableLabel}</dt>
+                <dd>{year.suitable[l]}</dd>
+              </div>
+              <div>
+                <dt>{dayLabel}</dt>
+                <dd>{year.day[l]}</dd>
+              </div>
+              <div>
+                <dt>{numbersLabel}</dt>
+                <dd>{year.numbers}</dd>
+              </div>
+            </dl>
+          </div>
           <div className="pills">
             {periods.map((a, i) => (
               <button key={i} aria-pressed={period === i} onClick={() => set(i)}>
@@ -81,8 +125,8 @@ export function Signs({ l, full = false }: { l: Lang; full?: boolean }) {
           <p>{practice[period][l]}</p>
           <small>
             {l === 'en'
-              ? 'These questions are for personal reflection and apply to any date. Prepared by '
-              : 'ఈ ప్రశ్నలు వ్యక్తిగత ఆలోచన కోసం. ఏ తేదీకైనా వర్తిస్తాయి. ప్రచురణ · '}
+              ? 'These predictions and reflections are for general spiritual guidance. Prepared by '
+              : 'ఈ రాశి ఫలాలు మరియు సూచనలు సాధారణ ఆధ్యాత్మిక మార్గదర్శనం కోసం. ప్రచురణ · '}
             {business.name[l]}
           </small>
         </section>

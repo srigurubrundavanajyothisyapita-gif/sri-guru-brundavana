@@ -11,6 +11,9 @@ import temple from '../public/images/siddhanti-temple.jpg'
 import grahaDosha from '../public/consultations/graha-dosha-nivarana.webp'
 import relationship from '../public/consultations/love-marriage.webp'
 import finances from '../public/consultations/business-finances.webp'
+import blackMagic from '../public/consultations/black-magic.webp'
+import vehicleAccidents from '../public/consultations/vehicle-accidents.webp'
+import realEstate from '../public/consultations/real-estate.webp'
 import Link from 'next/link'
 import { AddressBar } from './address-bar'
 import { Portrait } from './portrait'
@@ -91,6 +94,27 @@ const photos: Record<string, [StaticImageData, ReturnType<typeof p>]> = {
   family: [
     familyPlanning,
     p('A couple considering their family plans', 'కుటుంబం గురించి ఆలోచిస్తున్న దంపతులు'),
+  ],
+  'black-magic': [
+    blackMagic,
+    p(
+      'A worried couple seated near a lit brass lamp seeking peace and protection',
+      'దీపం పక్కన ఆందోళనతో కూర్చుని శాంతిని కోరుతున్న దంపతులు',
+    ),
+  ],
+  'vehicle-accidents': [
+    vehicleAccidents,
+    p(
+      'A man standing beside a garlanded car with a puja lamp for safe travel',
+      'వాహన పూజ దీపంతో కారు పక్కన నిలబడి భద్రతను ప్రార్థిస్తున్న వ్యక్తి',
+    ),
+  ],
+  'real-estate': [
+    realEstate,
+    p(
+      'A property developer reviewing land blueprints, model house and compass',
+      'భూమి ప్లాన్లు, ఇంటి నమూనా, దిక్సూచిని పరిశీలిస్తున్న రియల్ ఎస్టేట్ వ్యాపారి',
+    ),
   ],
 }
 export function ServiceImage({ s, l, detail = false }: Props & { s: Service; detail?: boolean }) {

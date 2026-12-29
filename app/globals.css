@@ -944,6 +944,76 @@ html:has(.portraitViewer[open]) {
   background: #fff1d4;
   border-color: var(--gold);
 }
+.colorDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #00000028;
+  flex: none;
+}
+.readingHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.readingHeader .symbol {
+  width: 72px;
+  flex: none;
+}
+.readingHeader h2 {
+  margin: 0;
+}
+.yearPredictionBox {
+  margin: 18px 0 22px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffaf0, #fff3da);
+  border: 1px solid #deb978;
+}
+.yearPredictionBox h3 {
+  margin: 0 0 8px;
+  color: var(--maroon);
+  font-size: 22px;
+}
+.yearPredictionBox p {
+  margin: 0 0 14px;
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+.yearDetails {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--edge);
+}
+.yearDetails div {
+  display: grid;
+  gap: 3px;
+}
+.yearDetails dt {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #7c4f15;
+}
+.yearDetails dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+@media (max-width: 640px) {
+  .yearDetails {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .previews {
   grid-template-columns: 1fr 1fr;
   align-items: stretch;

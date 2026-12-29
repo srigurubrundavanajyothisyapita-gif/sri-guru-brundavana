@@ -111,8 +111,8 @@ test('contact endpoints, translated validation, encoding and service links', () 
   }
 })
 test('distinct bilingual pages and six consultation points for each featured service', () => {
-  assert.equal(services.length, 18)
-  assert.equal(paths.length, 28 + spiritual.length)
+  assert.equal(services.length, 21)
+  assert.equal(paths.length, 31 + spiritual.length)
   assert(!paths.some((path) => /^(tools|blog)(\/|$)/.test(path)))
   assert.equal(new Set(featuredSlugs).size, 10)
   assert.equal(featuredSlugs.at(-1), 'graha-dosha')
@@ -127,7 +127,7 @@ test('distinct bilingual pages and six consultation points for each featured ser
 })
 
 test('each spiritual service has a unique image, bilingual page and three to five points', () => {
-  assert.equal(spiritual.length, 10)
+  assert.equal(spiritual.length, 7)
   assert.equal(new Set(spiritual.map((item) => item.image)).size, spiritual.length)
   for (const item of spiritual) {
     const page = 'spiritual/' + item.slug

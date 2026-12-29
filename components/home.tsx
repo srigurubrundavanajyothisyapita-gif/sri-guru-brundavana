@@ -18,12 +18,15 @@ import {
   Sun,
   Flame,
   ChevronRight,
+  ShieldAlert,
+  Car,
+  Building2,
 } from 'lucide-react'
 import { pages, ui } from '@/content/ui'
 import { siteRoot, enquiry, business, pair as p } from '@/lib/business'
 import { services, featuredSlugs } from '@/content/services'
 import { Portrait } from './portrait'
-import { spiritual } from '@/content/home'
+import { spiritual, sacredTitle, sacredOfferings } from '@/content/home'
 import { SpiritualGallery } from './consultations'
 import './home.css'
 
@@ -40,6 +43,9 @@ const focusAreas = [
   ['vastu', p('Home & Vastu', 'ఇల్లు, వాస్తు'), House],
   ['family', p('Family Harmony', 'కుటుంబ శాంతి'), UsersRound],
   ['graha-dosha', p('Graha Dosha Nivarana', 'గ్రహ దోష నివారణ'), Orbit],
+  ['black-magic', p('Black Magic & Evil Eye', 'బ్లాక్ మ్యాజిక్, దిష్టి భయం'), ShieldAlert],
+  ['vehicle-accidents', p('Vehicle Accidents', 'వాహన ప్రమాదాలు'), Car],
+  ['real-estate', p('Real Estate Problems', 'రియల్ ఎస్టేట్ సమస్యలు'), Building2],
 ] as const
 const icons = [
   ScrollText,
@@ -133,6 +139,37 @@ function OriginalServices({ l }: Props) {
   )
 }
 
+function SacredOfferings({ l }: Props) {
+  return (
+    <section className="sacredSection wrap blockpad" aria-label={sacredTitle[l]}>
+      <SectionTitle>{sacredTitle[l]}</SectionTitle>
+      <div className="sacredGrid">
+        {sacredOfferings.map((item) => (
+          <article className="sacredCard" key={item.id}>
+            <div className="sacredMedia">
+              <Image
+                src={item.image}
+                alt={item.alt[l]}
+                fill
+                quality={90}
+                sizes="(max-width: 760px) 92vw, 560px"
+              />
+            </div>
+            <div className="sacredContent">
+              <span className="sacredBadge">{item.badge[l]}</span>
+              <h3>{item.title[l]}</h3>
+              <p>{item.description[l]}</p>
+              <a className="btn" href={enquiry(l, item.title[l])}>
+                <WA />
+                {ui.enquire[l]}
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
 export function Home({ l }: Props) {
   return (
     <>
@@ -209,6 +246,7 @@ export function Home({ l }: Props) {
           alt: alt[l],
         }))}
       />
+      <SacredOfferings l={l} />
       <section className="wrap blockpad homeRashi">
         <SectionTitle>{l === 'en' ? 'Explore Your Horoscope' : 'మీ రాశి ఫలాలు చూడండి'}</SectionTitle>
         <Signs l={l} />

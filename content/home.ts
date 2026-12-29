@@ -1,6 +1,40 @@
 import { pair as p, type Pair } from '@/lib/business'
 
 export const spiritualTitle = p('Spiritual Services & Guidance', 'దైవిక సేవలు మరియు ఆధ్యాత్మిక మార్గదర్శనం')
+export const sacredTitle = p(
+  'Puja-Consecrated Rudraksha & Navaratna',
+  'పూజించిన రుద్రాక్షలు & నవరత్నాలు',
+)
+export const sacredOfferings = [
+  {
+    id: 'rudraksha',
+    image: '/spiritual/beads.webp',
+    alt: p(
+      'Authentic natural Rudraksha beads from single-faced to multi-faced mukhis',
+      'పూజ కోసం సిద్ధం చేసిన అసలైన ఏకముఖి నుండి చతుర్దశ ముఖి రుద్రాక్షలు',
+    ),
+    badge: p('Vedic Mantra Consecrated', 'వేద మంత్రాలతో పూజించినవి'),
+    title: p('Puja-Consecrated Rudraksha', 'పూజ చేసిన రుద్రాక్షలు ఇవ్వబడును'),
+    description: p(
+      'Authentic Rudraksha beads consecrated with traditional Vedic pujas and mantras are provided after reviewing your horoscope, tailored to your birth star for peace, protection and spiritual strength.',
+      'మీ జన్మ జాతకం, నక్షత్రం ఆధారంగా వేద మంత్రాలతో పూజ చేసిన అసలైన రుద్రాక్షలు ఇవ్వబడును. మనశ్శాంతి, ఆరోగ్య రక్షణ, ఆధ్యాత్మిక బలం మరియు దోష నివారణ కోసం తగిన రుద్రాక్షను సూచిస్తాం.',
+    ),
+  },
+  {
+    id: 'navaratna',
+    image: '/spiritual/navaratna.webp',
+    alt: p(
+      'The nine sacred Navaratna gemstones with Telugu planet names on a golden plate',
+      'నవగ్రహాలకు సంబంధించిన తొమ్మిది నవరత్నాలు (కెంపు, ముత్యం, పగడం, పచ్చ, పుష్యరాగం, నీలం, వజ్రం, గోమేధికం, వైడూర్యం)',
+    ),
+    badge: p('Horoscope-Matched Gemstones', 'జాతక ఆధారిత రత్న సూచనలు'),
+    title: p('Puja-Consecrated Navaratna', 'పూజ చేసిన నవరత్నాలు ఇవ్వబడును'),
+    description: p(
+      'Following a careful birth-chart analysis, genuine Navaratna gemstones—Ruby, Pearl, Coral, Emerald, Yellow Sapphire, Diamond, Blue Sapphire, Hessonite and Cat’s Eye—consecrated with Vedic pujas are provided.',
+      'మీ జన్మ జాతకం పరిశీలించిన తర్వాత వేద మంత్రాలతో పూజ చేసిన నాణ్యమైన నవరత్నాలు ఇవ్వబడును. గ్రహ అనుకూలత, మనశ్శాంతి, శుభ ఫలితాల కోసం తగిన రత్నాన్ని సూచించి అందిస్తాం.',
+    ),
+  },
+] as const
 export type SpiritualService = {
   slug: string
   title: Pair
@@ -127,32 +161,6 @@ export const spiritual: SpiritualService[] = [
     ],
   },
   {
-    slug: 'shani-dosha',
-    title: p('Shani Dosha Analysis', 'శని దోష పరిశీలన'),
-    summary: p(
-      'Horoscope review of Shani position, Elinati Shani & Ashtama Shani',
-      'జాతకంలో శని స్థితి, ఏలినాటి శని, అష్టమ శని ప్రభావాల పరిశీలన',
-    ),
-    image: '/spiritual/shani.webp',
-    alt: p('A stone idol of Shani with a crow', 'కాకి వాహనంతో శని దేవుని ప్రతిమ'),
-    intro: p(
-      'Examine Shani’s position in your horoscope, Elinati Shani, and Ashtama Shani through traditional Vedic astrology.',
-      'జాతకంలో శని గ్రహ స్థితి, ఏలినాటి శని, అష్టమ శని ప్రభావాలను సంప్రదాయ జ్యోతిష్య పద్ధతిలో పరిశీలించడం.',
-    ),
-    points: [
-      p('Locate Shani and the Moon in your birth chart.', 'జన్మ జాతకంలో శని, చంద్రుని స్థానాలను పరిశీలించండి.'),
-      p(
-        'Learn how the period called Elinati Shani is identified.',
-        'ఏలినాటి శని కాలాన్ని ఎలా గుర్తిస్తారో తెలుసుకోండి.',
-      ),
-      p('Ask how Ashtama Shani differs from Elinati Shani.', 'అష్టమ శనికి, ఏలినాటి శనికి మధ్య తేడా తెలుసుకోండి.'),
-      p(
-        'Discuss your present concerns and the prayers observed in your family.',
-        'ప్రస్తుత సందేహాలు, మీ కుటుంబంలో పాటించే పూజా విధానాలు చర్చించండి.',
-      ),
-    ],
-  },
-  {
     slug: 'vedic-homams',
     title: p('Vedic Homams', 'వైదిక హోమాలు'),
     summary: p(
@@ -248,75 +256,6 @@ export const spiritual: SpiritualService[] = [
       p(
         'Discuss a suitable date and the preparations needed at the property.',
         'పూజకు అనువైన తేదీ, ఆ స్థలంలో చేయాల్సిన ఏర్పాట్లు చర్చించండి.',
-      ),
-    ],
-  },
-  {
-    slug: 'thumb-reading',
-    bookingSlug: 'thumb-impression',
-    title: p('Thumb Impression Reading', 'బొటనవేలి ముద్ర పరిశీలన'),
-    summary: p(
-      'Traditional thumb-print loops & whorls reading for birth guidance',
-      'బొటనవేలి ముద్రలోని రేఖలు, సుడుల ఆధారంగా ప్రత్యక్ష జ్యోతిష్య పరిశీలన',
-    ),
-    image: '/spiritual/thumb-reading.webp',
-    alt: p(
-      'An astrologer examining a thumb impression with a couple',
-      'దంపతుల సమక్షంలో బొటనవేలి ముద్రను పరిశీలిస్తున్న జ్యోతిష్యులు',
-    ),
-    intro: p(
-      'Learn what happens during a thumb reading in Miyapur, how the impression is taken and how loops and whorls are examined.',
-      'మియాపూర్‌లో ప్రత్యక్ష సంప్రదింపు సమయంలో బొటనవేలి ముద్ర ఎలా తీసుకుంటారో, వంపులు, వలయాలు, సుడులను ఎలా పరిశీలిస్తారో తెలుసుకోండి.',
-    ),
-    points: [
-      p(
-        'Ask how a clear thumb impression is taken during your visit.',
-        'సంప్రదింపు సమయంలో బొటనవేలి ముద్రను స్పష్టంగా ఎలా తీసుకుంటారో అడగండి.',
-      ),
-      p(
-        'Look at the curves, loops and whorls in the impression.',
-        'ముద్రలోని వంపులు, వలయాలు, సుడులను పరిశీలించండి.',
-      ),
-      p(
-        'Learn how a thumb impression reading differs from a palm reading.',
-        'బొటనవేలి ముద్ర పరిశీలనకు, హస్త సాముద్రికానికి మధ్య తేడా తెలుసుకోండి.',
-      ),
-      p(
-        'Discuss your questions if you are unsure of your time of birth.',
-        'పుట్టిన సమయం కచ్చితంగా తెలియకపోతే మీ సందేహాలను చర్చించండి.',
-      ),
-    ],
-  },
-  {
-    slug: 'palm-reading',
-    bookingSlug: 'palmistry',
-    title: p('Palm Reading', 'అరచేతి రేఖల పరిశీలన'),
-    summary: p(
-      'Hasta Samudrikam reading of heart, head & life palm lines',
-      'హస్త సాముద్రికంలో అరచేతి ప్రధాన రేఖలు, గుర్తుల పరిశీలన',
-    ),
-    image: '/spiritual/palm-reading.webp',
-    alt: p('An astrologer studying the lines of an open palm', 'అరచేతి రేఖలను పరిశీలిస్తున్న జ్యోతిష్యులు'),
-    intro: p(
-      'During a palm reading, compare the heart, head and life lines on both hands. Ask how these markings are interpreted in Hasta Samudrikam.',
-      'రెండు అరచేతుల్లో హృదయ, బుద్ధి, జీవన రేఖలను పోల్చి చూడండి. హస్త సాముద్రికంలో ఈ గుర్తులను ఎలా అర్థం చేసుకుంటారో అడగండి.',
-    ),
-    points: [
-      p(
-        'Compare the shape and markings of your two palms.',
-        'రెండు అరచేతుల ఆకారం, గుర్తులను పోల్చి చూడండి.',
-      ),
-      p(
-        'Identify the lines traditionally called the heart, head and life lines.',
-        'హృదయ రేఖ, బుద్ధి రేఖ, జీవన రేఖలను గుర్తించండి.',
-      ),
-      p(
-        'Ask how the main lines and raised areas of the palm are read together.',
-        'ప్రధాన రేఖలు, అరచేతిలోని పర్వతాలను కలిపి ఎలా పరిశీలిస్తారో అడగండి.',
-      ),
-      p(
-        'Bring a question about work or relationships to guide the conversation.',
-        'ఉద్యోగం లేదా సంబంధాల గురించి మీకు ఉన్న ప్రశ్నతో చర్చ ప్రారంభించండి.',
       ),
     ],
   },

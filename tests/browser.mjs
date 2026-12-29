@@ -187,7 +187,17 @@ try {
     assert.deepEqual(
       await page.locator('.readingCard h3').allTextContents(),
       l === 'te'
-        ? ['ప్రేమ, వివాహం', 'ఉద్యోగం', 'వ్యాపారం', 'ఇల్లు, వాస్తు', 'కుటుంబ శాంతి', 'గ్రహ దోష నివారణ']
+        ? [
+            'ప్రేమ, వివాహం',
+            'ఉద్యోగం',
+            'వ్యాపారం',
+            'ఇల్లు, వాస్తు',
+            'కుటుంబ శాంతి',
+            'గ్రహ దోష నివారణ',
+            'బ్లాక్ మ్యాజిక్, దిష్టి భయం',
+            'వాహన ప్రమాదాలు',
+            'రియల్ ఎస్టేట్ సమస్యలు',
+          ]
         : [
             'Love & Marriage',
             'Job & Career',
@@ -195,6 +205,9 @@ try {
             'Home & Vastu',
             'Family Harmony',
             'Graha Dosha Nivarana',
+            'Black Magic & Evil Eye',
+            'Vehicle Accidents',
+            'Real Estate Problems',
           ],
     )
     assert.match(
@@ -229,7 +242,17 @@ try {
       await page
         .locator('.readingCard a:first-child')
         .evaluateAll((links) => links.map((link) => link.pathname.split('/').at(-1))),
-      ['relationships', 'career', 'business', 'vastu', 'family', 'graha-dosha'],
+      [
+        'relationships',
+        'career',
+        'business',
+        'vastu',
+        'family',
+        'graha-dosha',
+        'black-magic',
+        'vehicle-accidents',
+        'real-estate',
+      ],
     )
     assert.equal(await page.locator('.aboutHighlight').count(), 1)
     assert.equal(await page.locator('.vedicStats').count(), 0)
@@ -321,7 +344,7 @@ try {
     await resize(1440)
     await visit('/' + l)
     await page.locator('.serviceMenu button').click()
-    assert.equal(await page.locator('.flyout a').count(), 19)
+    assert.equal(await page.locator('.flyout a').count(), 22)
     await page.keyboard.press('Escape')
     await page.locator('.faq button').first().click()
     assert.equal(await page.locator('.faq button').first().getAttribute('aria-expanded'), 'true')

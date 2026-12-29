@@ -117,6 +117,9 @@ const servicePhotos: Record<string, string> = {
   relationships: 'love-marriage',
   business: 'business-finances',
   family: 'family-planning',
+  'black-magic': 'black-magic',
+  'vehicle-accidents': 'vehicle-accidents',
+  'real-estate': 'real-estate',
 }
 function preview(d: ReturnType<typeof details>, path: string) {
   if (d.ritual) return d.ritual.image

@@ -176,3 +176,160 @@ export const monthly = [
     'ఒక ఆలోచనకు రూపం ఇవ్వడానికి ఏ సృజనాత్మక అలవాటు ఉపయోగపడుతుంది?',
   ),
 ]
+
+export type YearlySign = {
+  theme: { en: string; te: string }
+  outlook: { en: string; te: string }
+  color: { en: string; te: string }
+  colorHex: string
+  suitable: { en: string; te: string }
+  day: { en: string; te: string }
+  numbers: string
+}
+
+export const yearlyHoroscopes: YearlySign[] = [
+  {
+    theme: p('Growth & Confidence', 'ఉత్సాహం & పురోగతి'),
+    outlook: p(
+      'This year brings fresh career momentum and bold decisions. Patience in family conversations and disciplined spending will turn new openings into lasting gains.',
+      'ఈ ఏడాది వృత్తి, వ్యాపారాల్లో కొత్త అవకాశాలు, మంచి పురోగతి ఉంటాయి. కుటుంబ విషయాల్లో ఓర్పుతో వ్యవహరిస్తే ఆర్థిక స్థిరత్వం, ఆనందం పెరుగుతాయి.',
+    ),
+    color: p('Saffron & Red', 'కాషాయం, ఎరుపు'),
+    colorHex: '#c24124',
+    suitable: p('Tuesday prayers, copper or jaggery charity, morning Surya namaskar', 'మంగళవారం సుబ్రహ్మణ్య ఆరాధన, రాగి లేదా బెల్లం దానం, ఉదయపు సూర్య నమస్కారం'),
+    day: p('Tuesday', 'మంగళవారం'),
+    numbers: '1, 9',
+  },
+  {
+    theme: p('Steady Prosperity', 'స్థిరమైన అభ్యుదయం'),
+    outlook: p(
+      'A grounding year for savings, property plans and family harmony. Consistent effort at work earns quiet respect and steady financial improvement.',
+      'ఆస్తి, పొదుపు, కుటుంబ సౌఖ్యానికి ఈ ఏడాది అనుకూలంగా ఉంటుంది. పనిలో నిలకడైన శ్రమతో గౌరవం, ఆర్థిక అభివృద్ధి లభిస్తాయి.',
+    ),
+    color: p('Cream White & Green', 'తెలుపు, ఆకుపచ్చ'),
+    colorHex: '#2f7a57',
+    suitable: p('Friday Devi puja, white flower offerings, silver or rice charity', 'శుక్రవారం లక్ష్మీదేవి పూజ, తెల్లని పూలు, బియ్యం లేదా వెండి దానం'),
+    day: p('Friday', 'శుక్రవారం'),
+    numbers: '2, 6',
+  },
+  {
+    theme: p('Learning & Partnerships', 'కొత్త పరిచయాలు & అభివృద్ధి'),
+    outlook: p(
+      'Clear communication opens helpful collaborations and skill growth this year. Avoid overcommitting and focus on completing one priority at a time.',
+      'మాటతీరు, కొత్త పరిచయాలు ఈ ఏడాది మంచి ఫలితాలను ఇస్తాయి. ఒకేసారి అనేక పనులు పెట్టుకోకుండా ముఖ్య లక్ష్యాలపై దృష్టి పెట్టండి.',
+    ),
+    color: p('Emerald Green', 'పచ్చ, లేత ఆకుపచ్చ'),
+    colorHex: '#257d4d',
+    suitable: p('Wednesday Vishnu sahasranamam, Tulasi seva, green gram charity', 'బుధవారం విష్ణు సహస్రనామ పారాయణం, తులసి పూజ, పెసలు దానం'),
+    day: p('Wednesday', 'బుధవారం'),
+    numbers: '3, 5',
+  },
+  {
+    theme: p('Home & Peace', 'కుటుంబ శాంతి & సౌఖ్యం'),
+    outlook: p(
+      'Emotional warmth and support from loved ones guide this year. Good time for home improvements, mindful rest and careful planning in finances.',
+      'కుటుంబ సభ్యుల సహకారం, మానసిక ప్రశాంతత ఈ ఏడాది మీకు బలంగా నిలుస్తాయి. ఇంటి అవసరాలు, ఆర్థిక ప్రణాళికలు సక్రమంగా సాగుతాయి.',
+    ),
+    color: p('Pearl White & Silver', 'ముత్యపు తెలుపు, వెండి'),
+    colorHex: '#64748b',
+    suitable: p('Monday Shiva abhishekam, milk or water offerings, calm evening prayer', 'సోమవారం శివాభిషేకం, పాలు లేదా బియ్యం దానం, ప్రశాంత ధ్యానం'),
+    day: p('Monday', 'సోమవారం'),
+    numbers: '2, 7',
+  },
+  {
+    theme: p('Leadership & Honour', 'గౌరవం & నాయకత్వం'),
+    outlook: p(
+      'Recognition for past hard work arrives alongside new responsibilities. Warmth and humility with elders and teammates will multiply your success.',
+      'గత కృషికి తగిన గుర్తింపు, కొత్త బాధ్యతలు ఈ ఏడాది వస్తాయి. పెద్దల ఆశీర్వాదం, వినయంతో కూడిన వ్యవహారం మరింత విజయాన్ని అందిస్తాయి.',
+    ),
+    color: p('Gold & Amber', 'బంగారు రంగు, నారింజ'),
+    colorHex: '#b87014',
+    suitable: p('Sunday Surya arghyam, Aditya Hrudayam, wheat or jaggery charity', 'ఆదివారం సూర్య ఆరాధన, ఆదిత్య హృదయం పారాయణం, గోధుమల దానం'),
+    day: p('Sunday', 'ఆదివారం'),
+    numbers: '1, 4',
+  },
+  {
+    theme: p('Clarity & Craft', 'వివేచన & నైపుణ్యం'),
+    outlook: p(
+      'Methodical planning brings relief in health routines, career structure and pending paperwork. Small steady habits create visible progress by mid-year.',
+      'క్రమశిక్షణ, స్పష్టమైన ప్రణాళికతో ఉద్యోగం, ఆరోగ్య విషయాల్లో శుభ మార్పులు కనిపిస్తాయి. ఆగిపోయిన పనులు క్రమంగా పూర్తవుతాయి.',
+    ),
+    color: p('Soft Green & Olive', 'ఆకుపచ్చ, లేత పసుపు'),
+    colorHex: '#3f7c4c',
+    suitable: p('Wednesday Ganesh & Vishnu puja, green leaves, feeding birds or cows', 'బుధవారం గణపతి పూజ, గోసేవ, ఆకుపచ్చ వస్త్రం లేదా పెసలు దానం'),
+    day: p('Wednesday', 'బుధవారం'),
+    numbers: '5, 6',
+  },
+  {
+    theme: p('Harmony & Balance', 'సామరస్యం & అనుబంధాలు'),
+    outlook: p(
+      'Relationships, creative work and legal or business agreements find smoother ground this year. Fair decisions and calm pacing keep harmony intact.',
+      'కుటుంబ, వ్యాపార భాగస్వామ్యాల్లో సామరస్యం పెరుగుతుంది. ఆర్థిక ఒప్పందాల్లో ఆలోచించి నిర్ణయాలు తీసుకుంటే మంచి ఫలితాలు ఉంటాయి.',
+    ),
+    color: p('Sky Blue & Ivory', 'ఆకాశ నీలం, తెలుపు'),
+    colorHex: '#2f6aa3',
+    suitable: p('Friday Mahalakshmi puja, fragrant flowers, sweet or white cloth charity', 'శుక్రవారం మహాలక్ష్మి పూజ, సుగంధ పుష్పాలు, తెల్ల వస్త్ర దానం'),
+    day: p('Friday', 'శుక్రవారం'),
+    numbers: '6, 8',
+  },
+  {
+    theme: p('Inner Strength', 'మనోబలం & మార్పు'),
+    outlook: p(
+      'A transformative year where quiet focus pays off in career and personal growth. Protect your peace, avoid hasty arguments and trust steady intuition.',
+      'లోతైన ఆలోచన, పట్టుదలతో కష్టమైన పనులనూ పూర్తి చేస్తారు. తొందరపాటు వాదనలకు దూరంగా ఉంటే వృత్తి, వ్యక్తిగత జీవితంలో మంచి మార్పులు వస్తాయి.',
+    ),
+    color: p('Deep Maroon & Coral', 'మెరూన్, పగడపు ఎరుపు'),
+    colorHex: '#7e1d32',
+    suitable: p('Tuesday Hanuman Chalisa, red flowers, sesame lamp lighting', 'మంగళవారం హనుమాన్ చాలీసా పారాయణం, ఎర్రని పూలు, దీపారాధన'),
+    day: p('Tuesday', 'మంగళవారం'),
+    numbers: '8, 9',
+  },
+  {
+    theme: p('Wisdom & Expansion', 'విజ్ఞానం & విస్తరణ'),
+    outlook: p(
+      'Opportunities for travel, higher learning and meaningful mentors brighten this year. Faith paired with practical budgeting supports family goals.',
+      'విద్య, ప్రయాణాలు, పెద్దల మార్గదర్శనం ద్వారా శుభ ఫలితాలు కలుగుతాయి. ఆదాయ వ్యయాల్లో సమతూకం పాటిస్తే కుటుంబ లక్ష్యాలు నెరవేరుతాయి.',
+    ),
+    color: p('Turmeric Yellow & Gold', 'పసుపు, బంగారు'),
+    colorHex: '#a87412',
+    suitable: p('Thursday Guru & Dattatreya puja, yellow flowers, chana dal charity', 'గురువారం గురు దత్తాత్రేయ పూజ, పసుపు పూలు, శనగపప్పు దానం'),
+    day: p('Thursday', 'గురువారం'),
+    numbers: '3, 9',
+  },
+  {
+    theme: p('Discipline & Reward', 'క్రమశిక్షణ & ఫలితం'),
+    outlook: p(
+      'Consistent effort brings tangible recognition and long-term stability this year. Prioritise joint health, rest and patient pacing in property or work matters.',
+      'నిరంతర శ్రమకు తగిన ప్రతిఫలం, దీర్ఘకాల స్థిరత్వం లభిస్తాయి. ఆరోగ్యం, విశ్రాంతిపై శ్రద్ధ పెడుతూ ఆస్తి, ఉద్యోగ నిర్ణయాలు ఓపికగా తీసుకోండి.',
+    ),
+    color: p('Royal Blue & Slate', 'నీలం, ముదురు బూడిద'),
+    colorHex: '#2a4b7c',
+    suitable: p('Saturday Shani & Venkateswara stotram, sesame oil lamp, black til charity', 'శనివారం వేంకటేశ్వర స్వామి దర్శనం, నువ్వుల నూనె దీపం, నువ్వుల దానం'),
+    day: p('Saturday', 'శనివారం'),
+    numbers: '4, 8',
+  },
+  {
+    theme: p('Vision & Renewal', 'నూతన ఆలోచనలు'),
+    outlook: p(
+      'Fresh ideas and supportive community networks bring progress this year. Stay consistent with routines and review financial commitments carefully.',
+      'కొత్త ఆలోచనలు, మిత్రుల సహకారం మంచి పురోగతిని ఇస్తాయి. రోజువారీ క్రమశిక్షణ, ఆర్థిక జాగ్రత్తలతో ఈ ఏడాది శుభంగా సాగుతుంది.',
+    ),
+    color: p('Indigo & Violet', 'నీలం, ఊదా'),
+    colorHex: '#464a96',
+    suitable: p('Saturday Shiva & Hanuman prayers, blue flowers, charitable food offering', 'శనివారం శివ, ఆంజనేయ ఆరాధన, అన్నదానం, దీపారాధన'),
+    day: p('Saturday', 'శనివారం'),
+    numbers: '4, 7',
+  },
+  {
+    theme: p('Grace & Intuition', 'దైవానుగ్రహం & శాంతి'),
+    outlook: p(
+      'Spiritual clarity, creative flow and gentle family warmth shape this year. Clear boundaries around time and finances help your kindness flourish.',
+      'ఆధ్యాత్మిక ప్రశాంతత, కుటుంబ అనురాగం, సృజనాత్మక ఆలోచనలు ఈ ఏడాది శుభ ఫలితాలు ఇస్తాయి. సమయం, ఆర్థిక విషయాల్లో స్పష్టత ఉంచుకోండి.',
+    ),
+    color: p('Golden Yellow & Saffron', 'పసుపు, కుంకుమ'),
+    colorHex: '#b37412',
+    suitable: p('Thursday Vishnu & Dakshinamurthy puja, turmeric-kumkum, temple visit', 'గురువారం విష్ణు, దక్షిణామూర్తి పూజ, పసుపు పుష్పాలు, ఆలయ దర్శనం'),
+    day: p('Thursday', 'గురువారం'),
+    numbers: '3, 7',
+  },
+]

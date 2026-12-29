@@ -378,6 +378,76 @@ html:lang(te) .spiritualDesc {
   object-fit: cover;
   object-position: center top;
 }
+.sacredSection .sectionTitle {
+  margin-bottom: 28px;
+}
+.sacredGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2.5vw, 28px);
+}
+.sacredCard {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #fffdf8, #fff6e4);
+  border: 1.5px solid #d7a354;
+  border-radius: 20px;
+  padding: 12px;
+  box-shadow:
+    0 12px 28px #5d182814,
+    inset 0 0 0 4px #fffdf8,
+    inset 0 0 0 5px #ebd19d;
+}
+.sacredMedia {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid #d8ab60;
+  background: #14080b;
+}
+.sacredMedia img {
+  object-fit: cover;
+}
+.sacredContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px 10px 8px;
+  gap: 10px;
+}
+.sacredBadge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #681d3214;
+  border: 1px solid #d5a659;
+  color: var(--maroon);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.sacredContent h3 {
+  margin: 0;
+  color: var(--maroon);
+  font-size: clamp(23px, 2.1vw, 30px);
+  line-height: 1.25;
+}
+.sacredContent p {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+.sacredContent .btn {
+  margin-top: auto;
+}
+@media (max-width: 760px) {
+  .sacredGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .homeRashi .signs {
   scroll-margin-top: 100px;
 }

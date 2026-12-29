@@ -174,11 +174,11 @@ try {
   const gallery = page.locator('.spiritualRail')
   await gallery.scrollIntoViewIfNeeded()
   const cards = gallery.locator('.spiritualSet').first().locator('a')
-  assert.equal(await cards.count(), 10)
+  assert.equal(await cards.count(), 7)
   const services = await cards.evaluateAll((links) =>
     links.map((a) => [a.pathname, a.querySelector('.spiritualTitle').textContent]),
   )
-  assert.equal(new Set(services.map(([path]) => path)).size, 10)
+  assert.equal(new Set(services.map(([path]) => path)).size, 7)
   assert.match(
     await page.locator('.hero .portraitOpen img').getAttribute('src'),
     /siddhanti-throne/,
@@ -219,7 +219,7 @@ try {
   await page.close()
   console.log(
     device,
-    'portrait swap, ten spiritual service pages, carousel and booking links passed',
+    'portrait swap, seven spiritual service pages, carousel and booking links passed',
   )
   const natural = await setup(device, false, 'no-preference')
   await natural.goto('/en', { waitUntil: 'domcontentloaded' })
