@@ -3,7 +3,9 @@ import type { NextConfig } from 'next'
 
 const localIPs = Object.values(networkInterfaces())
   .flat()
-  .filter((entry): entry is NonNullable<typeof entry> => entry?.family === 'IPv4' && !entry.internal)
+  .filter(
+    (entry): entry is NonNullable<typeof entry> => entry?.family === 'IPv4' && !entry.internal,
+  )
   .map((entry) => entry.address)
 
 const config: NextConfig = {
@@ -12,6 +14,23 @@ const config: NextConfig = {
   images: { qualities: [75, 88] },
   poweredByHeader: false,
   experimental: { cpus: 3 },
+  async redirects() {
+    const fromWWW = [{ type: 'host' as const, value: 'www\\.srigurubrundavanaastrology\\.com' }]
+    return [
+      {
+        source: '/',
+        has: fromWWW,
+        destination: 'https://srigurubrundavanaastrology.com/en',
+        permanent: true,
+      },
+      {
+        source: '/:path*',
+        has: fromWWW,
+        destination: 'https://srigurubrundavanaastrology.com/:path*',
+        permanent: true,
+      },
+    ]
+  },
   async headers() {
     return [
       {

@@ -4,8 +4,8 @@ export const siteRoot = (l: Lang) => '/' + l
 export type Pair = { en: string; te: string }
 export const pair = (en: string, te: string): Pair => ({ en, te })
 export const business = {
-  name: pair('Sri Guru Brindavana Jyothishya Peetham', 'శ్రీ గురు బృందావన జ్యోతిష్య పీఠం'),
-  shortName: pair('Sri Guru Brindavana', 'శ్రీ గురు బృందావన'),
+  name: pair('Sri Guru Brundavana Jyothishya Peetham', 'శ్రీ గురు బృందావన జ్యోతిష్య పీఠం'),
+  shortName: pair('Sri Guru Brundavana', 'శ్రీ గురు బృందావన'),
   subtitle: pair('Jyothishya Peetham', 'జ్యోతిష్య పీఠం'),
   astrologer: pair('Pandith Srikanth Siddhanti', 'పండిట్ శ్రీకాంత్ సిద్ధాంతి'),
   shortAstrologer: pair('Srikanth Siddhanti', 'శ్రీకాంత్ సిద్ధాంతి'),

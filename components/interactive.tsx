@@ -8,10 +8,6 @@ function Loading() {
     </div>
   )
 }
-export const Calendar = dynamic(() => import('./astro').then((m) => m.Calendar), {
-  ssr: false,
-  loading: Loading,
-})
 export const EnquiryForm = dynamic(() => import('./enquiry').then((m) => m.EnquiryForm), {
   loading: Loading,
 })

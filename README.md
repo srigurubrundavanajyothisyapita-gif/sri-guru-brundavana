@@ -1,8 +1,10 @@
 # sri-guru-brundavana
 
-Sri Guru Brindavana Jyothishya Peetham
+Sri Guru Brundavana Jyothishya Peetham
 
-The Next.js App Router serves 28 pages in each language. The root opens English at /en. The header links each page to its Telugu equivalent at /te and preserves the selected service or horoscope sign. Enquiries open an external WhatsApp draft. Sending the message and arranging a visit are separate steps.
+The Next.js App Router serves 38 pages in each language. The root opens English at /en. The header links each page to its Telugu equivalent at /te and preserves the selected service or horoscope sign. Enquiries open an external WhatsApp draft. Sending the message and arranging a visit are separate steps.
+
+See the [search audit](docs/search-audit.md) and [76-page comparison](docs/search-audit.csv) for the production checks and deployment priorities.
 
 ## Local setup
 
@@ -18,7 +20,7 @@ Open http://localhost:3000/en. No API keys or database are required. Fonts are s
 ## Production deployment
 
 1. Import this directory as a Next.js project on Vercel. Select Node 24, npm ci and npm run build. Keep the framework output settings at their defaults.
-2. Set SITE_URL to the real public HTTPS origin before building. See .env.example. Vercel's VERCEL_PROJECT_PRODUCTION_URL is a fallback. Local development defaults to http://localhost:3000. Do not use a private preview origin on a public deployment.
+2. The public origin is https://srigurubrundavanaastrology.com in lib/seo.ts. Canonicals, language alternates, social previews, structured data and the sitemap share this origin. Optional Google and Bing verification tokens go in the build environment. See .env.example.
 3. For self-hosting, run npm ci, npm run build and npm run start behind an HTTPS reverse proxy. Keep /_next/image and the root language redirect active. The site requires a Next-compatible runtime.
 4. Check /robots.txt, /sitemap.xml, the canonical links, social sharing, phone links and a WhatsApp draft on an actual device. Confirm the listed services, review translations with a Telugu editor, and have the draft legal pages checked for your operation before launch.
 5. Set the final domain in the hosting platform, rebuild and submit the sitemap to your search console. No third-party analytics are installed.

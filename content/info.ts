@@ -5,7 +5,7 @@ export const legal = {
     [
       p('Enquiries and WhatsApp', 'సందేశాలు, వాట్సాప్'),
       p(
-        'Your browser creates a WhatsApp link with the details you enter. The link may remain in your browser history. WhatsApp processes it under its own privacy terms. Sri Guru Brindavana Jyothishya Peetham receives your enquiry when you send the message in WhatsApp. Please leave out sensitive information.',
+        'Your browser creates a WhatsApp link with the details you enter. The link may remain in your browser history. WhatsApp processes it under its own privacy terms. Sri Guru Brundavana Jyothishya Peetham receives your enquiry when you send the message in WhatsApp. Please leave out sensitive information.',
         'మీరు ఇచ్చిన వివరాలతో మీ బ్రౌజర్\u200cలో వాట్సాప్ లింకు తయారవుతుంది. ఆ లింకు బ్రౌజర్ చరిత్రలో ఉండవచ్చు. వాట్సాప్ గోప్యతా విధానం వర్తిస్తుంది. మీరు వాట్సాప్\u200cలో సందేశం పంపినప్పుడే శ్రీ గురు బృందావన జ్యోతిష్య పీఠానికి చేరుతుంది. సున్నితమైన వివరాలు పంపకండి.',
       ),
     ],

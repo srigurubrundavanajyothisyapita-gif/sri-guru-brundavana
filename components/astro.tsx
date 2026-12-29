@@ -7,8 +7,8 @@ import { labels } from '@/content/calendar'
 
 type Props = { l: Lang }
 
-function useWeek(l: Lang) {
-  const [week, setWeek] = useState<Week>()
+function useWeek(l: Lang, initial?: Week) {
+  const [week, setWeek] = useState<Week | undefined>(initial)
   const [error, setError] = useState(false)
   const [attempt, setAttempt] = useState(0)
   useEffect(() => {
@@ -118,8 +118,8 @@ export function DailyPanchangam({ l }: Props) {
   )
 }
 
-export function Calendar({ l }: Props) {
-  const { week, error, retry } = useWeek(l)
+export function Calendar({ l, initial }: Props & { initial: Week }) {
+  const { week, error, retry } = useWeek(l, initial)
   const [selected, select] = useState('')
   if (!week)
     return (

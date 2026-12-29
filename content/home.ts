@@ -4,6 +4,7 @@ export const spiritualTitle = p('Spiritual Services & Guidance', 'దైవి�
 export type SpiritualService = {
   slug: string
   title: Pair
+  summary: Pair
   image: string
   alt: Pair
   intro: Pair
@@ -15,11 +16,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'sarpa-samskara',
     title: p('Sarpa Samskara Puja', 'సర్ప సంస్కార పూజ'),
+    summary: p(
+      'Ashlesha Bali Puja, Naga Pratishtha & Rahu–Ketu Shanti',
+      'ఆశ్లేష బలి పూజ, నాగ ప్రతిష్ఠ, రాహు–కేతు శాంతి',
+    ),
     image: '/spiritual/naga.webp',
     alt: p('Two stone Nagas adorned with flowers', 'పూలతో అలంకరించిన జంట నాగ ప్రతిమలు'),
     intro: p(
-      'Explore the different forms of Naga worship and the customs your family follows.',
-      'నాగారాధనలోని వివిధ పూజలు, మీ కుటుంబ ఆచారాల గురించి తెలుసుకోండి.',
+      'Discuss Sarpa Samskara, Naga Pratishtha and Rahu–Ketu Shanti with the astrologer in Miyapur. Ask how each fits your family’s traditions.',
+      'మియాపూర్‌లో సర్ప సంస్కారం, నాగ ప్రతిష్ఠ, రాహు–కేతు శాంతి గురించి చర్చించండి. మీ కుటుంబ ఆచారాలకు ఏ పూజ సరిపోతుందో తెలుసుకోండి.',
     ),
     points: [
       p(
@@ -40,11 +45,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'kuja-graha-shanti',
     title: p('Kuja Graha Shanti Puja', 'కుజగ్రహ శాంతి పూజ'),
+    summary: p(
+      'Sri Subrahmanya Swamy Abhishekam & Kuja Dosha Nivarana Homam',
+      'శ్రీ సుబ్రహ్మణ్య స్వామి అభిషేకం, కుజదోష నివారణ హోమం',
+    ),
     image: '/spiritual/kuja.webp',
     alt: p('Kuja seated on a ram between temple lamps', 'దీపాల మధ్య మేష వాహనంపై కుజ గ్రహ ప్రతిమ'),
     intro: p(
-      'Discuss the position of Kuja in your birth chart and questions about marriage compatibility.',
-      'జాతకంలో కుజుడి స్థానం, వివాహ పొంతనకు సంబంధించిన సందేహాలు చర్చించండి.',
+      'Ask how Kuja is placed in your birth chart and discuss Kuja Shanti, Subrahmanya Abhishekam and marriage compatibility.',
+      'జాతకంలో కుజుడి స్థానం, వివాహ పొంతన, కుజ శాంతి పూజ, సుబ్రహ్మణ్య స్వామి అభిషేకం గురించి జ్యోతిష్యులతో చర్చించండి.',
     ),
     points: [
       p(
@@ -64,11 +73,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'navagraha-shanti',
     title: p('Navagraha Shanti Puja', 'నవగ్రహ శాంతి పూజ'),
+    summary: p(
+      'Navagraha Kalasha Sthapana & Navagraha Shanti Homam',
+      'నవగ్రహ కలశ స్థాపన, నవగ్రహ శాంతి హోమం',
+    ),
     image: '/spiritual/navagraha.webp',
     alt: p('The nine Navagraha deities with flowers and lamps', 'పూలు, దీపాలతో అలంకరించిన నవగ్రహ విగ్రహాలు'),
     intro: p(
-      'Learn how the nine Grahas are honoured in a traditional Navagraha ceremony.',
-      'నవగ్రహ పూజలో తొమ్మిది గ్రహాలను సంప్రదాయంగా ఎలా ఆరాధిస్తారో తెలుసుకోండి.',
+      'Navagraha Shanti honours the nine Grahas. Ask about the purpose of the puja, Kalasha Sthapana and how to prepare for a homam.',
+      'నవగ్రహ శాంతి పూజలో తొమ్మిది గ్రహాలను ఆరాధిస్తారు. కలశ స్థాపన ప్రాముఖ్యం, హోమానికి కావలసిన ఏర్పాట్ల గురించి తెలుసుకోండి.',
     ),
     points: [
       p(
@@ -88,14 +101,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'mangalya-dosha',
     title: p('Mangalya Dosha Analysis', 'మాంగళ్య దోష పరిశీలన'),
+    summary: p('Arati Chettu Vivaham & Shiva Parvati Aradhana', 'అరటి చెట్టు వివాహం, శివ పార్వతి ఆరాధన'),
     image: '/spiritual/arati.webp',
     alt: p(
       'Two banana plants dressed for a marriage ritual',
       'వివాహ ఆచారం కోసం అలంకరించిన రెండు అరటి మొక్కలు',
     ),
     intro: p(
-      'Bring your questions about marriage traditions and the customs followed before a wedding.',
-      'వివాహానికి ముందు పాటించే ఆచారాలు, మీ కుటుంబ సంప్రదాయాల గురించి అడగండి.',
+      'Discuss Mangalya Dosha in a birth chart, the banana plant marriage ritual and Shiva Parvati worship before a wedding.',
+      'వివాహానికి ముందు జాతకంలో మాంగళ్య దోష పరిశీలన, అరటి చెట్టు వివాహం, శివపార్వతుల ఆరాధన గురించి తెలుసుకోండి.',
     ),
     points: [
       p(
@@ -115,11 +129,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'shani-dosha',
     title: p('Shani Dosha Analysis', 'శని దోష పరిశీలన'),
+    summary: p(
+      'Horoscope review of Shani position, Elinati Shani & Ashtama Shani',
+      'జాతకంలో శని స్థితి, ఏలినాటి శని, అష్టమ శని ప్రభావాల పరిశీలన',
+    ),
     image: '/spiritual/shani.webp',
     alt: p('A stone idol of Shani with a crow', 'కాకి వాహనంతో శని దేవుని ప్రతిమ'),
     intro: p(
-      'Discuss Shani in your horoscope and the periods traditionally associated with its transit.',
-      'మీ జాతకంలో శని స్థానం, గోచారానికి సంబంధించిన కాలాల గురించి చర్చించండి.',
+      'Examine Shani’s position in your horoscope, Elinati Shani, and Ashtama Shani through traditional Vedic astrology.',
+      'జాతకంలో శని గ్రహ స్థితి, ఏలినాటి శని, అష్టమ శని ప్రభావాలను సంప్రదాయ జ్యోతిష్య పద్ధతిలో పరిశీలించడం.',
     ),
     points: [
       p('Locate Shani and the Moon in your birth chart.', 'జన్మ జాతకంలో శని, చంద్రుని స్థానాలను పరిశీలించండి.'),
@@ -137,11 +155,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'vedic-homams',
     title: p('Vedic Homams', 'వైదిక హోమాలు'),
+    summary: p(
+      'Navagraha Shanti, Maha Mrityunjaya, Chandi & Rudra Homam',
+      'నవగ్రహ శాంతి, మహా మృత్యుంజయ, చండీ, రుద్ర హోమాలు',
+    ),
     image: '/spiritual/homam.webp',
     alt: p('A sacred fire in a flower-decorated homa kundam', 'పూలతో అలంకరించిన హోమగుండంలో అగ్ని'),
     intro: p(
-      'Compare four traditional fire ceremonies and discuss which one suits your occasion.',
-      'నాలుగు వైదిక హోమాల గురించి తెలుసుకొని మీ సందర్భానికి ఏది అనుకూలమో చర్చించండి.',
+      'Compare Navagraha Shanti, Maha Mrityunjaya, Chandi and Rudra homams. Discuss the occasion and your family’s customs.',
+      'నవగ్రహ శాంతి, మహా మృత్యుంజయ, చండీ, రుద్ర హోమాల మధ్య తేడాలు తెలుసుకోండి. మీ సందర్భం, కుటుంబ ఆచారాల గురించి చర్చించండి.',
     ),
     points: [
       p(
@@ -165,14 +187,18 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'ashlesha-bali',
     title: p('Ashlesha Bali Sarpa Dosha Nivarana Puja', 'ఆశ్లేష బలి సర్పదోష నివారణ పూజ'),
+    summary: p(
+      'Traditional Naga mandala & kalasha puja during Ashlesha Nakshatra',
+      'ఆశ్లేష నక్షత్రంలో నాగుల ముగ్గు, కలశ స్థాపనతో సర్పదోష పూజ',
+    ),
     image: '/spiritual/ashlesha-bali.webp',
     alt: p(
       'A kalasha and two Naga designs prepared for Ashlesha Bali',
       'ఆశ్లేష బలి పూజకు సిద్ధం చేసిన కలశం, నాగుల ముగ్గులు',
     ),
     intro: p(
-      'Ask about the Ashlesha Bali tradition and how to prepare for the puja.',
-      'ఆశ్లేష బలి సంప్రదాయం, పూజకు కావలసిన ఏర్పాట్ల గురించి అడగండి.',
+      'Ashlesha Bali is a form of Naga worship. Ask about Ashlesha Nakshatra, the offerings, the date and what your family should bring.',
+      'ఆశ్లేష బలి నాగారాధనలో ఒక పూజ. ఆశ్లేష నక్షత్రం ప్రాముఖ్యం, పూజ తేదీ, నైవేద్యాలు, తీసుకురావలసిన సామగ్రి గురించి అడగండి.',
     ),
     points: [
       p(
@@ -196,11 +222,15 @@ export const spiritual: SpiritualService[] = [
   {
     slug: 'vastu-dosha-puja',
     title: p('Vastu Dosha Nivarana Puja', 'వాస్తు దోష నివారణ పూజ'),
+    summary: p(
+      'Vastu mandala & kalasha puja for homes, offices & new buildings',
+      'ఇల్లు, కార్యాలయం, నూతన భవనాలకు వాస్తు మండల, కలశ పూజ',
+    ),
     image: '/spiritual/vastu-puja.webp',
     alt: p('A Vastu mandala with a brass kalasha and lamps', 'ఇత్తడి కలశం, దీపాలతో వాస్తు మండలం'),
     intro: p(
-      'Discuss a Vastu puja for your home, workplace or new building.',
-      'ఇల్లు, కార్యాలయం లేదా కొత్త భవనంలో వాస్తు పూజ గురించి చర్చించండి.',
+      'Planning a Vastu puja for your home or workplace? Bring your floor plan and discuss the mandala, kalasha and arrangements at the property.',
+      'ఇంట్లో లేదా కార్యాలయంలో వాస్తు పూజ చేయాలనుకుంటున్నారా? భవనం ప్లాన్ తీసుకువచ్చి వాస్తు మండలం, కలశం, పూజ ఏర్పాట్ల గురించి చర్చించండి.',
     ),
     points: [
       p(
@@ -225,14 +255,18 @@ export const spiritual: SpiritualService[] = [
     slug: 'thumb-reading',
     bookingSlug: 'thumb-impression',
     title: p('Thumb Impression Reading', 'బొటనవేలి ముద్ర పరిశీలన'),
+    summary: p(
+      'Traditional thumb-print loops & whorls reading for birth guidance',
+      'బొటనవేలి ముద్రలోని రేఖలు, సుడుల ఆధారంగా ప్రత్యక్ష జ్యోతిష్య పరిశీలన',
+    ),
     image: '/spiritual/thumb-reading.webp',
     alt: p(
       'An astrologer examining a thumb impression with a couple',
       'దంపతుల సమక్షంలో బొటనవేలి ముద్రను పరిశీలిస్తున్న జ్యోతిష్యులు',
     ),
     intro: p(
-      'See how an astrologer studies the patterns in a thumb impression during an in-person reading.',
-      'ప్రత్యక్ష సంప్రదింపులో బొటనవేలి ముద్రలోని రేఖలను ఎలా పరిశీలిస్తారో తెలుసుకోండి.',
+      'Learn what happens during a thumb reading in Miyapur, how the impression is taken and how loops and whorls are examined.',
+      'మియాపూర్‌లో ప్రత్యక్ష సంప్రదింపు సమయంలో బొటనవేలి ముద్ర ఎలా తీసుకుంటారో, వంపులు, వలయాలు, సుడులను ఎలా పరిశీలిస్తారో తెలుసుకోండి.',
     ),
     points: [
       p(
@@ -257,11 +291,15 @@ export const spiritual: SpiritualService[] = [
     slug: 'palm-reading',
     bookingSlug: 'palmistry',
     title: p('Palm Reading', 'అరచేతి రేఖల పరిశీలన'),
+    summary: p(
+      'Hasta Samudrikam reading of heart, head & life palm lines',
+      'హస్త సాముద్రికంలో అరచేతి ప్రధాన రేఖలు, గుర్తుల పరిశీలన',
+    ),
     image: '/spiritual/palm-reading.webp',
     alt: p('An astrologer studying the lines of an open palm', 'అరచేతి రేఖలను పరిశీలిస్తున్న జ్యోతిష్యులు'),
     intro: p(
-      'Explore the lines and shape of your hands through the tradition of Hasta Samudrikam.',
-      'హస్త సాముద్రిక సంప్రదాయంలో అరచేతి ఆకారం, రేఖల గురించి తెలుసుకోండి.',
+      'During a palm reading, compare the heart, head and life lines on both hands. Ask how these markings are interpreted in Hasta Samudrikam.',
+      'రెండు అరచేతుల్లో హృదయ, బుద్ధి, జీవన రేఖలను పోల్చి చూడండి. హస్త సాముద్రికంలో ఈ గుర్తులను ఎలా అర్థం చేసుకుంటారో అడగండి.',
     ),
     points: [
       p(

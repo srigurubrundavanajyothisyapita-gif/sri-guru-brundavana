@@ -201,9 +201,10 @@ export function Home({ l }: Props) {
       </section>
       <SpiritualGallery
         l={l}
-        cards={spiritual.map(({ slug, title, image, alt }) => ({
+        cards={spiritual.map(({ slug, title, summary, image, alt }) => ({
           slug,
           title: title[l],
+          summary: summary[l],
           image,
           alt: alt[l],
         }))}

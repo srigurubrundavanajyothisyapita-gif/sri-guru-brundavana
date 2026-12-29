@@ -1,6 +1,8 @@
 import { HighlightName } from '@/components/highlight-name'
 import Link from 'next/link'
 import { Fragment } from 'react'
+import { connection } from 'next/server'
+import { panchangamWeek } from '@/lib/panchangam'
 import { notFound } from 'next/navigation'
 import { paths, details, metadata, schema } from '@/lib/seo'
 import { legal } from '@/content/info'
@@ -20,7 +22,8 @@ import {
 } from '@/components/common'
 import { Home } from '@/components/home'
 import { Signs } from '@/components/signs'
-import { Calendar, EnquiryForm } from '@/components/interactive'
+import { Calendar } from '@/components/astro'
+import { EnquiryForm } from '@/components/interactive'
 type Params = { params: Promise<{ lang: Lang; slug?: string[] }> }
 export function generateStaticParams() {
   return paths.map((path) => ({ slug: path ? path.split('/') : [] }))
@@ -38,6 +41,7 @@ export async function generateMetadata(props: Params) {
 export default async function Page(props: Params) {
   const { path, l } = await parse(props)
   const { s, ritual, title, description, crumbs } = details(path, l)
+  if (path === 'panchangam') await connection()
   const info = legal[path as keyof typeof legal]
   const topics = [
     ...services,
@@ -58,12 +62,16 @@ export default async function Page(props: Params) {
       {path ? (
         <div className="mast">
           <div className="wrap">
-            <div className="crumbs">
+            <div
+              role="navigation"
+              className="crumbs"
+              aria-label={l === 'en' ? 'Breadcrumb' : 'పేజీ మార్గం'}
+            >
               {crumbs.map((c, i) => (
                 <Fragment key={c.url}>
                   {i > 0 && <span aria-hidden="true">/</span>}
                   {i === crumbs.length - 1 ? (
-                    <span>
+                    <span aria-current="page">
                       <HighlightName>{c.name}</HighlightName>
                     </span>
                   ) : (
@@ -109,7 +117,7 @@ export default async function Page(props: Params) {
       )}
       {path === 'panchangam' && (
         <div className="wrap narrow blockpad">
-          <Calendar l={l} />
+          <Calendar l={l} initial={panchangamWeek(new Date(), l)} />
         </div>
       )}
       {path === 'book' && (

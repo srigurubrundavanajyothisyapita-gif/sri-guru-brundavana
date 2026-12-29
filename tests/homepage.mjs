@@ -175,7 +175,9 @@ try {
   await gallery.scrollIntoViewIfNeeded()
   const cards = gallery.locator('.spiritualSet').first().locator('a')
   assert.equal(await cards.count(), 10)
-  const services = await cards.evaluateAll((links) => links.map((a) => [a.pathname, a.textContent]))
+  const services = await cards.evaluateAll((links) =>
+    links.map((a) => [a.pathname, a.querySelector('.spiritualTitle').textContent]),
+  )
   assert.equal(new Set(services.map(([path]) => path)).size, 10)
   assert.match(
     await page.locator('.hero .portraitOpen img').getAttribute('src'),

@@ -17,8 +17,8 @@ export const services = [
     'vedic-astrology',
     p('Vedic Astrology & Horoscope Reading', 'వేద జ్యోతిష్యం మరియు జాతక పరిశీలన'),
     p(
-      'Explore questions about your life through a traditional reading of your birth chart.',
-      'జన్మ జాతకాన్ని పరిశీలిస్తూ మీ జీవితానికి సంబంధించిన ప్రశ్నలను చర్చించండి.',
+      'A Vedic astrology consultation starts with your birth chart. Bring your date, time and place of birth and a question about family or work.',
+      'వేద జ్యోతిష్య సంప్రదింపు జన్మ జాతకంతో మొదలవుతుంది. పుట్టిన తేదీ, సమయం, స్థలంతో పాటు కుటుంబం లేదా ఉద్యోగం గురించి మీ ప్రశ్న తీసుకురండి.',
     ),
     p(
       'Jyotisha considers the rising sign, the Moon and planetary periods together. Their different perspectives can open a conversation about recurring patterns.',
@@ -40,8 +40,8 @@ export const services = [
     'kundali',
     p('Kundali and Birth Chart Analysis', 'జన్మ కుండలి విశ్లేషణ'),
     p(
-      'Learn how the houses, signs and planetary placements in your Kundali fit together.',
-      'కుండలిలో భావాలు, రాశులు, గ్రహ స్థానాల మధ్య సంబంధాన్ని తెలుసుకోండి.',
+      'A Kundali reading explains your Lagna, Moon sign and planetary periods. Bring an existing birth chart or your birth details for review.',
+      'జన్మ కుండలి విశ్లేషణలో లగ్నం, చంద్ర రాశి, గ్రహ దశలను వివరిస్తారు. మీ వద్ద ఉన్న జాతకం లేదా జన్మ వివరాలు తీసుకురండి.',
     ),
     p(
       'The Lagna, or rising sign, marks the first house of the birth chart. Two people born on the same day can have different ascendants and different chart readings.',
@@ -60,8 +60,8 @@ export const services = [
     'marriage-compatibility',
     p('Marriage Compatibility & Guidance', 'వివాహ పొంతన మరియు వివాహ సంబంధిత సూచనలు'),
     p(
-      'Discuss Kundali matching and the questions that matter to both partners before marriage.',
-      'వివాహానికి ముందు జాతక పొంతనతో పాటు ఇద్దరికీ ముఖ్యమైన విషయాలను చర్చించండి.',
+      'Kundali matching compares both partners’ birth charts. Bring both sets of birth details to discuss marriage compatibility and Kuja Dosha.',
+      'వివాహ పొంతన కోసం వధూవరుల జాతకాలను పోల్చి చూస్తారు. వివాహ అనుకూలత, కుజదోషం గురించి చర్చించేందుకు ఇద్దరి జన్మ వివరాలు తీసుకురండి.',
     ),
     p(
       'In traditional matching, birth stars are compared across several kootas. Families may give different weight to each factor. Both partners’ wishes and consent come first.',
@@ -86,8 +86,8 @@ export const services = [
     'relationships',
     p('Love and Marriage Guidance', 'ప్రేమ, వివాహ మార్గదర్శనం'),
     p(
-      'Discuss marriage delays, family concerns about your choice of partner or challenges in your relationship.',
-      'వివాహంలో ఆలస్యం, కుటుంబ సభ్యుల అభిప్రాయాలు, బంధంలో ఎదురయ్యే ఇబ్బందుల గురించి చర్చించండి.',
+      'Ask about marriage delays, family objections to a love marriage or communication with your partner during a private consultation.',
+      'వివాహం ఆలస్యం, ప్రేమ వివాహానికి కుటుంబ సభ్యుల అభ్యంతరాలు లేదా భాగస్వామితో మనస్పర్థల గురించి వ్యక్తిగతంగా చర్చించండి.',
     ),
     p(
       'Venus and the seventh house often frame a traditional discussion of partnership. Your own experience gives those symbols meaning.',
@@ -109,8 +109,8 @@ export const services = [
     'career',
     p('Career, Business & Financial Guidance', 'ఉద్యోగం, వ్యాపారం మరియు ఆర్థిక పరిస్థితులపై మార్గదర్శనం'),
     p(
-      'Discuss a difficult job search, a career change or challenges at work through a Vedic birth chart reading.',
-      'ఉద్యోగ అన్వేషణ, వృత్తి మార్పు, కార్యాలయంలో సవాళ్ల గురించి చర్చించండి.',
+      'A career astrology reading focuses on your current job search, a change of role or the decision to start a business in light of your birth chart.',
+      'ఉద్యోగ అన్వేషణ, వృత్తిలో మార్పు లేదా వ్యాపారం ప్రారంభించాలనే ఆలోచన గురించి మీ జన్మ జాతకం ఆధారంగా చర్చించండి.',
     ),
     p(
       'In Vedic astrology, the tenth house relates to work and public responsibilities. Your consultation can focus on how these themes relate to your interests and the roles you are considering.',
@@ -132,8 +132,8 @@ export const services = [
     'business',
     p('Business Astrology', 'వ్యాపార జ్యోతిష్యం'),
     p(
-      'Bring a traditional perspective to a new venture, partnership or change of direction.',
-      'కొత్త వ్యాపారం, భాగస్వామ్యం లేదా మార్పును సంప్రదాయ కోణంలో పరిశీలించండి.',
+      'Discuss a new venture, a business partnership or a change in direction. Bring your birth details and the dates you are considering.',
+      'కొత్త వ్యాపారం, భాగస్వామ్యం లేదా వ్యాపార మార్పుల గురించి చర్చించండి. మీ జన్మ వివరాలు, మీరు ఆలోచిస్తున్న తేదీలు తీసుకురండి.',
     ),
     p(
       'A business reading considers the seventh house of partnerships and the tenth house of work. You can ask about choosing a partner or planning a launch.',
@@ -158,8 +158,8 @@ export const services = [
     'family',
     p('Family Astrology', 'కుటుంబ జ్యోతిష్యం'),
     p(
-      'Explore family traditions, responsibilities and changes at home.',
-      'కుటుంబ సంప్రదాయాలు, బాధ్యతలు, ఇంట్లో మార్పుల గురించి చర్చించండి.',
+      'Discuss family responsibilities, tensions at home or a move. A family astrology consultation starts with the question you want to address.',
+      'కుటుంబ బాధ్యతలు, ఇంట్లో మనస్పర్థలు లేదా నివాస మార్పు గురించి చర్చించండి. మీకు ముఖ్యమైన ప్రశ్నతో సంప్రదింపు ప్రారంభమవుతుంది.',
     ),
     p(
       'The second and fourth houses are associated with family life and home. These themes can prompt reflection on how different generations share responsibilities.',
@@ -178,8 +178,8 @@ export const services = [
     'financial',
     p('Financial Astrology', 'ఆర్థిక జ్యోతిష్యం'),
     p(
-      'Reflect on your attitudes toward resources, spending and long-term priorities.',
-      'వనరులు, ఖర్చులు, దీర్ఘకాలిక ప్రాధాన్యాల పట్ల మీ వైఖరిని పరిశీలించండి.',
+      'Explore how traditional astrology describes attitudes to money, spending and saving. This consultation does not provide investment advice.',
+      'డబ్బు, ఖర్చులు, పొదుపు విషయంలో మీ ధోరణిని సంప్రదాయ జ్యోతిష్యం ఎలా వివరిస్తుందో తెలుసుకోండి. ఇందులో పెట్టుబడి సలహాలు ఇవ్వరు.',
     ),
     p(
       'Traditionally, the second house represents accumulated resources and the eleventh relates to gains. Treat these as prompts for reflection only.',
@@ -201,8 +201,8 @@ export const services = [
     'numerology',
     p('Numerology', 'సంఖ్యా శాస్త్రం'),
     p(
-      'Discover traditional symbolic associations of names and birth dates.',
-      'పేరు, జన్మ తేదీలోని సంఖ్యలకు సంప్రదాయం ఆపాదించే అర్థాలను తెలుసుకోండి.',
+      'A numerology consultation explores the traditional meanings of numbers in your name and birth date. Bring the spelling you normally use.',
+      'సంఖ్యా శాస్త్రంలో మీ పేరు, జన్మ తేదీలోని సంఖ్యల సంప్రదాయ అర్థాలను పరిశీలిస్తారు. మీరు వాడే పేరు స్పెల్లింగ్ తీసుకురండి.',
     ),
     p(
       'Number systems assign values to letters or reduce dates to a single digit. Results depend on the alphabet and convention used.',
@@ -221,8 +221,8 @@ export const services = [
     'vastu',
     p('Vastu Consultation', 'వాస్తు శాస్త్ర సంప్రదింపులు'),
     p(
-      'Discuss plot selection, room layouts and construction delays with reference to traditional Vastu principles.',
-      'స్థల ఎంపిక, గదుల అమరిక, నిర్మాణంలో జాప్యం గురించి వాస్తు దృష్టితో చర్చించండి.',
+      'Bring a site plan or floor plan for a Vastu consultation in Hyderabad. Discuss plot selection, the main entrance, room layout and construction.',
+      'హైదరాబాద్‌లో వాస్తు సంప్రదింపుకు స్థలం లేదా ఇంటి ప్లాన్ తీసుకురండి. స్థలం ఎంపిక, ప్రధాన ద్వారం, గదుల అమరిక, నిర్మాణం గురించి చర్చించండి.',
     ),
     p(
       'Vastu traditions use directions and a planning grid to think about entrances, open space and room functions. Local climate and daily use also matter.',
@@ -247,8 +247,8 @@ export const services = [
     'muhurtham',
     p('Muhurtham Selection', 'ముహూర్త నిర్ణయం'),
     p(
-      'Consider traditional timings for weddings, housewarmings and new beginnings.',
-      'వివాహం, గృహప్రవేశం, కొత్త ప్రారంభాలకు సంప్రదాయ సమయాలను పరిశీలించండి.',
+      'Choose a muhurtham for a wedding, housewarming or new venture. Share the event location, preferred dates and family requirements.',
+      'వివాహం, గృహప్రవేశం లేదా వ్యాపార ప్రారంభానికి ముహూర్తం నిర్ణయించేందుకు కార్యక్రమ స్థలం, అనువైన తేదీలు, కుటుంబ అవసరాలు తెలియజేయండి.',
     ),
     p(
       'A Muhurtham is a time chosen for a particular rite. Local sunrise, Tithi, Nakshatra and family custom all shape the choice.',
@@ -270,8 +270,8 @@ export const services = [
     'graha-dosha',
     p('Graha Dosha Nivarana', 'గ్రహ దోష నివారణ'),
     p(
-      'Ask what a particular planetary combination means in the context of your full birth chart.',
-      'మీరు విన్న గ్రహ యోగం గురించి మొత్తం జాతకం ఆధారంగా తెలుసుకోండి.',
+      'Graha Dosha Nivarana guidance explains a planetary combination in your chart and the traditional prayers or rituals associated with it.',
+      'గ్రహ దోష నివారణ సంప్రదింపులో మీ జాతకంలోని గ్రహ యోగం, దానికి సంబంధించిన సంప్రదాయ ప్రార్థనలు, పూజలను వివరిస్తారు.',
     ),
     p(
       'Different lineages interpret the same placement differently. A reading can examine how a rule is applied and when exceptions are considered.',
@@ -296,8 +296,8 @@ export const services = [
     'spiritual-remedies',
     p('Spiritual Pujas & Remedies', 'ఆధ్యాత్మిక పూజలు మరియు దోష పరిహార సూచనలు'),
     p(
-      'Explore devotional practices that fit your beliefs and daily routine.',
-      'మీ నమ్మకాలకు, దినచర్యకు సరిపోయే ఆధ్యాత్మిక పద్ధతులను తెలుసుకోండి.',
+      'Discuss the purpose of a puja, homam or daily prayer and how to prepare according to your family’s spiritual tradition.',
+      'పూజ, హోమం లేదా నిత్య ప్రార్థన ఉద్దేశం, మీ కుటుంబ సంప్రదాయం ప్రకారం ఎలా సిద్ధం కావాలో తెలుసుకోండి.',
     ),
     p(
       'Prayer, charity and quiet reflection have different meanings across households. You can discuss their significance and decide what feels appropriate.',
@@ -319,8 +319,8 @@ export const services = [
     'personal-horoscope',
     p('Personalised Horoscope Reading', 'వ్యక్తిగత జాతక పరిశీలన'),
     p(
-      'Look beyond a general sign description with a reading focused on your own questions.',
-      'సాధారణ రాశి వివరణకు మించి మీ ప్రశ్నలపై దృష్టి పెట్టే జాతక పరిశీలన.',
+      'A personal horoscope reading uses your birth date, time and place to explore a specific question about relationships, work or a life change.',
+      'వ్యక్తిగత జాతక పరిశీలనలో మీ పుట్టిన తేదీ, సమయం, స్థలం ఆధారంగా సంబంధాలు, వృత్తి లేదా జీవితంలో మార్పు గురించి చర్చిస్తారు.',
     ),
     p(
       'A personal reading can compare transits with the birth chart and the traditional sequence of planetary periods called Dashas.',
@@ -341,7 +341,10 @@ export const services = [
   service(
     'palmistry',
     p('Palmistry', 'హస్త సాముద్రికం'),
-    p('Learn how a palm is read in Hasta Samudrikam.', 'హస్త సాముద్రికంలో అరచేతిని ఎలా పరిశీలిస్తారో తెలుసుకోండి.'),
+    p(
+      'Palmistry, or Hasta Samudrikam, examines the lines and shape of both hands. You can request an in-person reading without an exact birth time.',
+      'హస్త సాముద్రికంలో రెండు అరచేతుల రేఖలు, ఆకారాన్ని పరిశీలిస్తారు. పుట్టిన సమయం కచ్చితంగా తెలియకపోయినా ప్రత్యక్షంగా సంప్రదించవచ్చు.',
+    ),
     p(
       'A reading considers both hands, including the shape of the palm, the mounts and the lines. You can ask how the different features are interpreted together.',
       'అరచేతి ఆకారం, పర్వతాలు, రేఖలను రెండు చేతుల్లో పరిశీలిస్తారు. వాటిని కలిపి ఎలా అర్థం చేసుకుంటారో అడగవచ్చు.',
@@ -359,8 +362,8 @@ export const services = [
     'thumb-impression',
     p('Thumb Impression Astrology', 'బొటనవేలి ముద్ర ఆధారిత జ్యోతిష్యం'),
     p(
-      'Explore a traditional reading of the patterns on your thumb.',
-      'బొటనవేలి ముద్రలోని ఆకృతుల గురించి తెలుసుకోండి.',
+      'Thumb impression astrology examines ridge patterns on the thumb. Ask about an in-person reading in Miyapur if your birth time is uncertain.',
+      'బొటనవేలి ముద్ర జ్యోతిష్యంలో వేలిపై రేఖల అమరికను పరిశీలిస్తారు. జన్మ సమయం తెలియకపోయినా మియాపూర్‌లో ప్రత్యక్షంగా సంప్రదించవచ్చు.',
     ),
     p(
       'The practitioner examines the thumb in person and explains the patterns according to tradition. Keep your fingerprints private when making an appointment.',
@@ -382,8 +385,8 @@ export const services = [
     'childbirth',
     p('Childbirth & Family Planning Astrology', 'సంతాన సంబంధిత జ్యోతిష్య పరిశీలన'),
     p(
-      'Discuss family planning and the traditional interpretation of Santhana Yogam.',
-      'సంతాన యోగం, కుటుంబ ప్రణాళికపై సంప్రదాయ దృక్పథాన్ని తెలుసుకోండి.',
+      'Discuss the traditional meaning of Santhana Yogam in a birth chart and your questions about starting a family. This is a spiritual consultation.',
+      'జన్మ జాతకంలో సంతాన యోగం సంప్రదాయ అర్థం, కుటుంబ ప్రణాళిక గురించి మీ ప్రశ్నలు చర్చించండి. ఇది ఆధ్యాత్మిక సంప్రదింపు.',
     ),
     p(
       'This is a spiritual conversation about family life. Please consult a qualified medical professional for fertility or pregnancy concerns.',
@@ -405,8 +408,8 @@ export const services = [
       'కుజ, కాలసర్ప, రాహు-కేతు మరియు పితృ దోషాల పరిశీలన',
     ),
     p(
-      'Explore specific combinations in the context of your complete horoscope.',
-      'మీ పూర్తి జాతకంలో ప్రత్యేక గ్రహ కలయికల గురించి తెలుసుకోండి.',
+      'A dosha analysis examines Kuja, Kala Sarpa, Rahu–Ketu and Pitru Dosha in the context of the full birth chart. Bring any earlier reading.',
+      'కుజ, కాలసర్ప, రాహు–కేతు, పితృ దోషాల గురించి పూర్తి జన్మ జాతకం ఆధారంగా పరిశీలిస్తారు. పాత జాతక విశ్లేషణ ఉంటే తీసుకురండి.',
     ),
     p(
       'If you have heard a particular Dosha mentioned, bring the chart so you can discuss the interpretation and any exceptions.',

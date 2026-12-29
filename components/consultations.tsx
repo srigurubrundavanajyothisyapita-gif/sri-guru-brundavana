@@ -7,7 +7,7 @@ import { ArrowUpRight, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-rea
 import { siteRoot, type Lang } from '@/lib/business'
 import { spiritualTitle } from '@/content/home'
 
-type Card = { slug: string; title: string; image: string; alt: string }
+type Card = { slug: string; title: string; summary: string; image: string; alt: string }
 export function SpiritualGallery({ l, cards }: { l: Lang; cards: Card[] }) {
   const [paused, setPaused] = useState(false)
   const [hover, setHover] = useState(false)
@@ -141,9 +141,12 @@ export function SpiritualGallery({ l, cards }: { l: Lang; cards: Card[] }) {
                       sizes="(max-width: 550px) 70vw, 300px"
                     />
                   </span>
-                  <span>
-                    {item.title}
-                    <ArrowUpRight size={18} />
+                  <span className="spiritualBody">
+                    <span className="spiritualTitle">
+                      {item.title}
+                      <ArrowUpRight size={18} />
+                    </span>
+                    <span className="spiritualDesc">{item.summary}</span>
                   </span>
                 </Link>
               ))}

@@ -1,7 +1,7 @@
 'use client'
 import { HighlightName } from '@/components/highlight-name'
 import { animate } from 'motion/mini'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { Plus, Minus } from 'lucide-react'
 export function Reveal({ children }: { children: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null)
@@ -28,18 +28,24 @@ export function Reveal({ children }: { children: React.ReactNode }) {
   return <div ref={ref}>{children}</div>
 }
 export function Accordion({ rows }: { rows: string[][] }) {
+  const prefix = useId()
   const [index, set] = useState(-1)
   return (
     <div className="faq">
       {rows.map(([q, a], i) => (
         <section key={q}>
           <h3>
-            <button aria-expanded={index === i} onClick={() => set(index === i ? -1 : i)}>
+            <button
+              type="button"
+              aria-controls={prefix + '-answer-' + i}
+              aria-expanded={index === i}
+              onClick={() => set(index === i ? -1 : i)}
+            >
               {q}
               {index === i ? <Minus /> : <Plus />}
             </button>
           </h3>
-          <div className="answer" aria-hidden={index !== i}>
+          <div id={prefix + '-answer-' + i} className="answer" aria-hidden={index !== i}>
             <div className="overflow-hidden">
               <p>
                 <HighlightName>{a}</HighlightName>

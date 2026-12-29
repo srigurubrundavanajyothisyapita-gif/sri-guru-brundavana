@@ -246,7 +246,7 @@ try {
       l === 'en' ? ['Book Your Slot', 'Our Services'] : ['మీ స్లాట్ బుక్ చేయండి', 'మా సేవలు'],
     )
     assert.equal(await page.locator('video track[default]').getAttribute('srclang'), l)
-    assert.match(await page.locator('.hero h1').innerText(), /Brindavana|బృందావన/)
+    assert.match(await page.locator('.hero h1').innerText(), /Brundavana|బృందావన/)
     assert.match(await page.locator('.focusIntro').innerText(), /palmistry|అరచేతి/)
     assert.equal(await page.locator('.concernGrid a').count(), 10)
     await page.locator('.daily dd').first().waitFor()

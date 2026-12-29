@@ -1,0 +1,114 @@
+[
+  {
+    "page": "/en/panchangam",
+    "lighthouse": "13.8.0",
+    "measured": "2026-12-29T14:46:32.686Z",
+    "mode": "mobile",
+    "score": 100,
+    "checks": {
+      "document-title": 1,
+      "meta-description": 1,
+      "http-status-code": 1,
+      "link-text": 1,
+      "crawlable-anchors": 1,
+      "is-crawlable": 1,
+      "robots-txt": 1,
+      "hreflang": 1,
+      "canonical": 1
+    }
+  },
+  {
+    "page": "/en/services/marriage-compatibility",
+    "lighthouse": "13.8.0",
+    "measured": "2026-12-29T14:45:55.892Z",
+    "mode": "mobile",
+    "score": 100,
+    "checks": {
+      "document-title": 1,
+      "image-alt": 1,
+      "meta-description": 1,
+      "http-status-code": 1,
+      "link-text": 1,
+      "crawlable-anchors": 1,
+      "is-crawlable": 1,
+      "robots-txt": 1,
+      "hreflang": 1,
+      "canonical": 1
+    }
+  },
+  {
+    "page": "/en",
+    "lighthouse": "13.8.0",
+    "measured": "2026-12-29T14:44:59.995Z",
+    "mode": "mobile",
+    "score": 100,
+    "checks": {
+      "document-title": 1,
+      "image-alt": 1,
+      "meta-description": 1,
+      "http-status-code": 1,
+      "link-text": 1,
+      "crawlable-anchors": 1,
+      "is-crawlable": 1,
+      "robots-txt": 1,
+      "hreflang": 1,
+      "canonical": 1
+    }
+  },
+  {
+    "page": "/te/contact",
+    "lighthouse": "13.8.0",
+    "measured": "2026-12-29T14:46:53.390Z",
+    "mode": "mobile",
+    "score": 100,
+    "checks": {
+      "document-title": 1,
+      "meta-description": 1,
+      "http-status-code": 1,
+      "link-text": 1,
+      "crawlable-anchors": 1,
+      "is-crawlable": 1,
+      "robots-txt": 1,
+      "hreflang": 1,
+      "canonical": 1
+    }
+  },
+  {
+    "page": "/te/spiritual/ashlesha-bali",
+    "lighthouse": "13.8.0",
+    "measured": "2026-12-29T14:46:14.079Z",
+    "mode": "mobile",
+    "score": 100,
+    "checks": {
+      "document-title": 1,
+      "image-alt": 1,
+      "meta-description": 1,
+      "http-status-code": 1,
+      "link-text": 1,
+      "crawlable-anchors": 1,
+      "is-crawlable": 1,
+      "robots-txt": 1,
+      "hreflang": 1,
+      "canonical": 1
+    }
+  },
+  {
+    "page": "/te",
+    "lighthouse": "13.8.0",
+    "measured": "2026-12-29T14:45:33.742Z",
+    "mode": "mobile",
+    "score": 100,
+    "checks": {
+      "document-title": 1,
+      "image-alt": 1,
+      "meta-description": 1,
+      "http-status-code": 1,
+      "link-text": 1,
+      "crawlable-anchors": 1,
+      "is-crawlable": 1,
+      "robots-txt": 1,
+      "hreflang": 1,
+      "canonical": 1
+    }
+  }
+]

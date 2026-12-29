@@ -5,7 +5,7 @@ import { enquirySchema, whatsappURL } from '@/lib/enquiry'
 import { phone, whatsapp, business, enquiry } from '@/lib/business'
 import { spiritual } from '@/content/home'
 import { services, featuredSlugs } from '@/content/services'
-import { metadata, paths } from '@/lib/seo'
+import { schema, metadata, paths, base, url } from '@/lib/seo'
 import { panchangamWeek } from '@/lib/panchangam'
 test('Swiss Ephemeris 2.10 Lahiri geocentric positions, mean node and Ascendant in Hyderabad', () => {
   for (const [date, values] of [
@@ -139,6 +139,36 @@ test('each spiritual service has a unique image, bilingual page and three to fiv
       assert.equal(metadata(page, l).description, item.intro[l])
       for (const point of item.points)
         assert.match(point[l], l === 'te' ? /\p{Script=Telugu}/u : /[A-Za-z]/)
+    }
+  }
+})
+
+test('public search identity, page links, translations and previews agree', async () => {
+  const { existsSync } = await import('node:fs')
+  assert.equal(base, 'https://srigurubrundavanaastrology.com')
+  for (const l of ['en', 'te'] as const) {
+    const descriptions = new Set()
+    for (const path of paths) {
+      const page = metadata(path, l)
+      const canonical = url(path, l)
+      assert.equal(page.alternates?.canonical, canonical)
+      assert.equal(page.alternates?.languages?.['x-default'], url(path, 'en'))
+      assert.equal(page.openGraph?.siteName, business.name[l])
+      assert.equal(page.openGraph?.url, canonical)
+      const image = page.openGraph?.images
+      assert(
+        Array.isArray(image) && existsSync('public' + new URL(String(image[0])).pathname),
+        path,
+      )
+      assert(page.description && !descriptions.has(page.description), path)
+      descriptions.add(page.description)
+      const graph = schema(path, l)['@graph']
+      const record = graph.find((v) => v['@id'] === canonical + '#page')
+      assert.equal(record?.description, page.description)
+      assert.equal(record?.inLanguage, l + '-IN')
+      assert.equal(graph.find((v) => v['@type'] === 'LocalBusiness')?.name, business.name[l])
+      if (path.includes('/'))
+        assert.equal(graph.find((v) => v['@type'] === 'Service')?.url, canonical)
     }
   }
 })

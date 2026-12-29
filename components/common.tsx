@@ -230,6 +230,7 @@ export function About({ l, full = false }: Props & { full?: boolean }) {
   )
 }
 export function Cards({ l, list = services }: { list?: Service[] } & Props) {
+  const Heading = list === services ? 'h2' : 'h3'
   return (
     <div className="cards">
       {list.map((s) => (
@@ -238,9 +239,9 @@ export function Cards({ l, list = services }: { list?: Service[] } & Props) {
             <div className="crop">
               <ServiceImage s={s} l={l} />
             </div>
-            <h3>
+            <Heading>
               {s.name[l]} <ArrowRight size={18} />
-            </h3>
+            </Heading>
             <p>{s.summary[l]}</p>
           </Link>
           <a className="textlink" href={enquiry(l, s.name[l])}>
@@ -327,7 +328,7 @@ export function ServicePage({ s, l }: Props & { s: Service }) {
           <ServiceImage s={s} l={l} detail />
         </div>
         <div>
-          <h2>{l === 'en' ? 'The traditional perspective' : 'సంప్రదాయ దృక్పథం'}</h2>
+          <h2>{l === 'en' ? 'How the consultation works' : 'సంప్రదింపు విధానం'}</h2>
           <p>{s.context[l]}</p>
           <h3>{l === 'en' ? 'What we can discuss' : 'చర్చించగల విషయాలు'}</h3>
           <ul className="serviceTopics">

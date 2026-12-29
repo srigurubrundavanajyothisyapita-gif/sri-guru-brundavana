@@ -66,8 +66,8 @@ export const faq = [
   [
     p('How do I arrange a consultation?', 'సంప్రదింపు సమయం ఎలా కోరాలి?'),
     p(
-      'Call or send a WhatsApp enquiry with the topic you would like to discuss and a convenient date.',
-      'మీరు చర్చించాలనుకునే విషయం, అనువైన తేదీ ఫోన్ లేదా వాట్సాప్ ద్వారా తెలియజేయండి.',
+      `Call ${business.phone} or send a WhatsApp message with your question and preferred date. In-person consultations in Madeenaguda, Hyderabad are available in Telugu and English.`,
+      `${business.phone} నంబరుకు ఫోన్ చేయండి లేదా మీ ప్రశ్న, అనువైన తేదీని వాట్సాప్‌లో పంపండి. హైదరాబాద్‌లోని మదీనాగూడలో తెలుగు, ఆంగ్ల భాషల్లో ప్రత్యక్షంగా సంప్రదించవచ్చు.`,
     ),
   ],
   [
@@ -79,10 +79,10 @@ export const faq = [
   ],
   [p('What information should I bring?', 'ఏ వివరాలు తీసుకురావాలి?'), ui.bring],
   [
-    p('Can I consult without exact birth time?', 'జన్మ సమయం కచ్చితంగా తెలియకపోతే ఎలా?'),
+    p('Can I consult an astrologer without an exact birth time?', 'జన్మ సమయం కచ్చితంగా తెలియకపోతే ఎలా?'),
     p(
-      'Yes. Guidance can also be given through palmistry (Hasta Samudrikam), thumb impression (Angustha Mudra), and photo reading.',
-      'హస్త సాముద్రికం, బొటనవేలి ముద్ర ద్వారా కూడా సంప్రదించవచ్చు.',
+      'Yes. If your birth time is uncertain, ask about palmistry (Hasta Samudrikam) or thumb impression astrology. Mention whether your birth time is approximate or unknown.',
+      'జన్మ సమయం తెలియకపోయినా హస్త సాముద్రికం లేదా బొటనవేలి ముద్ర ఆధారంగా సంప్రదించవచ్చు. సమయం అంచనా మాత్రమే అయితే ఆ విషయం ముందే చెప్పండి.',
     ),
   ],
   [p('How do I confirm an appointment?', 'సమయాన్ని ఎలా నిర్ధారించుకోవాలి?'), ui.confirm],

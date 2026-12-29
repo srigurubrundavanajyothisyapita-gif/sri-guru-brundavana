@@ -10,7 +10,7 @@ export function Portrait({ l, hero = false }: { l: Lang; hero?: boolean }) {
   const src = hero ? '/images/siddhanti-throne.jpg' : '/images/siddhanti-temple.jpg'
   const alt = hero
     ? l === 'en'
-      ? 'Pandith Srikanth Siddhanti seated on the ceremonial throne at Sri Guru Brindavana Jyothishya Peetham'
+      ? 'Pandith Srikanth Siddhanti seated on the ceremonial throne at Sri Guru Brundavana Jyothishya Peetham'
       : 'శ్రీ గురు బృందావన జ్యోతిష్య పీఠంలో సింహాసనంపై పండిట్ శ్రీకాంత్ సిద్ధాంతి గారు'
     : l === 'en'
       ? 'Pandith Srikanth Siddhanti at the temple'

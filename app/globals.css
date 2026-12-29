@@ -890,7 +890,7 @@ html:has(.portraitViewer[open]) {
 .card :is(h3, p, .textlink, .eyebrow) {
   margin-inline: 24px;
 }
-.card h3 {
+.card :is(h2, h3) {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1478,7 +1478,7 @@ dd {
   .prose p {
     font-size: 16px;
   }
-  .card h3 {
+  .card :is(h2, h3) {
     font-size: 25px;
   }
   .prose h2 {
@@ -1691,7 +1691,7 @@ header {
 .card .crop {
   border-bottom: 3px double #cc9d53;
 }
-.card h3 {
+.card :is(h2, h3) {
   font-weight: 700;
 }
 .cta {
@@ -2476,7 +2476,7 @@ body:has(.welcome[open]) .greetingControl {
 
 .mast h1,
 .prose h2,
-.card h3,
+.card :is(h2, h3),
 .aboutHighlight h2,
 .signs > *,
 .values dd {
