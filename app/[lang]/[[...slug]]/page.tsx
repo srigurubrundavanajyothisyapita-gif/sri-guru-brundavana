@@ -24,6 +24,7 @@ import { Home } from '@/components/home'
 import { Signs } from '@/components/signs'
 import { Calendar } from '@/components/astro'
 import { EnquiryForm } from '@/components/interactive'
+import { ContactForm } from '@/components/contact-form'
 type Params = { params: Promise<{ lang: Lang; slug?: string[] }> }
 export function generateStaticParams() {
   return paths.map((path) => ({ slug: path ? path.split('/') : [] }))
@@ -127,8 +128,8 @@ export default async function Page(props: Params) {
       )}
       {path === 'contact' && (
         <div className="wrap split blockpad">
+          <ContactForm l={l} />
           <Details l={l} />
-          <EnquiryForm l={l} options={options} slugs={slugs} />
         </div>
       )}
       {info && (
@@ -143,7 +144,7 @@ export default async function Page(props: Params) {
           ))}
         </div>
       )}
-      {!['contact', 'book'].includes(path) && <CTA l={l} />}
+      {!['contact', 'book'].includes(path) && <CTA l={l} home={!path} />}
     </>
   )
 }

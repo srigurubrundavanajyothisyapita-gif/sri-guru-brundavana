@@ -1208,6 +1208,46 @@ label {
   gap: 18px;
   margin: 24px auto;
 }
+.homeContact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 60px);
+  align-items: center;
+}
+.quickContact {
+  text-align: left;
+  width: min(100%, 560px);
+  min-width: 0;
+  margin-inline: auto;
+  padding: clamp(16px, 2vw, 26px);
+}
+.quickContact h2 {
+  font-size: clamp(26px, 2.3vw, 34px);
+}
+.quickContact .fields {
+  gap: 12px;
+  margin: 16px 0;
+}
+.quickContact label span {
+  font-weight: 400;
+  color: #645344;
+}
+.quickContact textarea::placeholder {
+  color: #75695f;
+  opacity: 1;
+}
+.quickContact :is(input, textarea) {
+  padding: 9px 11px;
+  margin-top: 4px;
+  min-height: 44px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.quickContact .btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+}
 .error {
   display: block;
   font-size: 14px;
@@ -1350,6 +1390,7 @@ dd {
   .gallery {
     grid-template-columns: repeat(2, 1fr);
   }
+  .homeContact,
   .split:has(form) {
     grid-template-columns: 1fr;
     gap: 40px;

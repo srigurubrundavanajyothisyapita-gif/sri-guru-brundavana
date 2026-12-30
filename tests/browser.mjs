@@ -178,6 +178,34 @@ try {
     }
     console.log('Layout and axe', l, JSON.stringify(problems).slice(-2000))
     await resize(375)
+    await page.route('https://wa.me/**', (r) => r.fulfill({ status: 204 }))
+    for (const path of ['', '/contact']) {
+      await visit('/' + l + path)
+      const form = page.locator('.quickContact')
+      assert.equal(await form.locator('input,textarea,select').count(), 4)
+      const send = form.getByRole('button')
+      const field = (name) => form.locator('[name=' + name + ']')
+      await send.click()
+      assert(await field('name').evaluate((el) => el.matches(':invalid')))
+      await field('name').fill(l === 'en' ? 'Test User' : 'శ్రీ')
+      await field('phone').fill('123')
+      const message = 'జాతకం & Vastu?\nSlot #2'
+      await field('message').fill(message)
+      await send.click()
+      assert(await field('phone').evaluate((el) => el.matches(':invalid')))
+      await field('phone').fill('+91 98765 43210')
+      await field('email').fill('invalid')
+      await send.click()
+      assert(await field('email').evaluate((el) => el.matches(':invalid')))
+      await field('email').fill(path ? 'test+slot@example.org' : '')
+      const [request] = await Promise.all([page.waitForRequest('https://wa.me/**'), send.click()])
+      const url = new URL(request.url())
+      assert.equal(url.pathname, '/916366888444')
+      const draft = url.searchParams.get('text')
+      assert(draft.includes(message) && draft.includes('+91 98765 43210'))
+      assert.equal(draft.includes(l === 'en' ? 'Email:' : 'ఈమెయిల్:'), Boolean(path))
+      if (path) assert(draft.includes('test+slot@example.org'))
+    }
     await visit('/' + l + '/services/kundali')
     await page.locator('main a[href$="/book#kundali"]').click()
     await page.waitForFunction(
@@ -290,7 +318,6 @@ try {
     await page.fill('[name=date]', '2099-02-28')
     await page.fill('[name=time]', '13:23')
     await page.fill('[name=message]', 'A & B # తెలుగు')
-    await page.route('https://wa.me/**', (r) => r.fulfill({ status: 204 }))
     const [request] = await Promise.all([
       page.waitForRequest('https://wa.me/**'),
       page.locator('form button').click(),

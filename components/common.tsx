@@ -16,6 +16,7 @@ import vehicleAccidents from '../public/consultations/vehicle-accidents.webp'
 import realEstate from '../public/consultations/real-estate.webp'
 import Link from 'next/link'
 import { AddressBar } from './address-bar'
+import { ContactForm } from './contact-form'
 import { Portrait } from './portrait'
 import { Phone, ArrowRight, CalendarDays, MapPin, MessageCircle, ClipboardList } from 'lucide-react'
 import {
@@ -166,29 +167,32 @@ export function ContactButtons({ l, topic }: { topic?: string } & Props) {
     </div>
   )
 }
-export function CTA({ l }: Props) {
+export function CTA({ l, home = false }: Props & { home?: boolean }) {
   return (
     <section className="cta">
       <Halo />
       <Halo />
-      <div className="wrap relative">
-        <Divider />
-        <div className="vedicMantra">
-          <span aria-hidden="true">ॐ</span>
-          <span>
-            {l === 'en'
-              ? 'Shubham Bhavatu · ' + business.name[l]
-              : 'శుభం భవతు · ' + business.name[l]}
-          </span>
+      <div className={home ? 'wrap relative homeContact' : 'wrap relative'}>
+        <div>
+          <Divider />
+          <div className="vedicMantra">
+            <span aria-hidden="true">ॐ</span>
+            <span>
+              {l === 'en'
+                ? 'Shubham Bhavatu · ' + business.name[l]
+                : 'శుభం భవతు · ' + business.name[l]}
+            </span>
+          </div>
+          <h2>{ui.book[l]}</h2>
+          <ConsultationFee l={l} />
+          <p className="consultationDetails">
+            <HighlightName l={l} />
+            <span aria-hidden="true"> · </span>
+            <span>{business.type[l]}</span>
+          </p>
+          <ContactButtons l={l} />
         </div>
-        <h2>{ui.book[l]}</h2>
-        <ConsultationFee l={l} />
-        <p className="consultationDetails">
-          <HighlightName l={l} />
-          <span aria-hidden="true"> · </span>
-          <span>{business.type[l]}</span>
-        </p>
-        <ContactButtons l={l} />
+        {home && <ContactForm l={l} />}
       </div>
     </section>
   )
