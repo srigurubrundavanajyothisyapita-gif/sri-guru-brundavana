@@ -66,7 +66,13 @@ const photos: Record<string, [StaticImageData, ReturnType<typeof p>]> = {
     ),
   ],
   palmistry: [palm, p('Palm reading during a consultation', 'హస్త సాముద్రిక పరిశీలన')],
-  'thumb-impression': [thumb, p('In-person hand examination', 'ప్రత్యక్షంగా చేతిని పరిశీలిస్తున్న జ్యోతిష్యులు')],
+  'thumb-impression': [
+    thumb,
+    p(
+      'An astrologer examining a thumb impression with a couple',
+      'దంపతుల సమక్షంలో బొటనవేలి ముద్రను పరిశీలిస్తున్న జ్యోతిష్యులు',
+    ),
+  ],
   'marriage-compatibility': [wedding, p('A couple at their wedding', 'వివాహ వేడుకలో వధూవరులు')],
   childbirth: [
     familyPlanning,

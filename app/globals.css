@@ -2019,6 +2019,72 @@ video::cue(b) {
 .footerVisit a[href^='tel:'] {
   white-space: nowrap;
 }
+.branchesBand {
+  background: linear-gradient(135deg, #42091d, #681d32 52%, #480b20);
+  border-top: 2px solid #d5a354;
+  border-bottom: 2px solid #d5a354;
+  padding: clamp(32px, 4.5vw, 52px) 0;
+  text-align: center;
+  color: #fff7e6;
+}
+.branchesInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.mainBranchPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 22px;
+  border-radius: 999px;
+  background: #fffdf7;
+  color: var(--ink);
+  border: 1.5px solid #e2b462;
+  box-shadow: 0 6px 18px #1f040d40;
+  font-size: clamp(16px, 1.5vw, 19px);
+  font-weight: 600;
+}
+.mainBranchPill strong {
+  color: var(--maroon);
+  font-style: italic;
+}
+.branchList {
+  margin: 4px auto 0;
+  max-width: 920px;
+  font-size: clamp(15px, 1.35vw, 17px);
+  line-height: 1.85;
+  color: #fff7e6;
+}
+.branchesLabel {
+  color: #ffdc85;
+  font-style: italic;
+  margin-right: 4px;
+}
+.branchSep {
+  color: #e6b86a;
+  margin-inline: 4px;
+}
+.branchesPhone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font: 800 clamp(28px, 4vw, 40px)/1.15 Inter, sans-serif;
+  letter-spacing: 0.04em;
+  color: #ffe28a;
+  text-decoration: none;
+}
+.branchesPhone:hover {
+  color: #fff;
+}
+.branchesNote {
+  margin: 0;
+  font-size: clamp(15.5px, 1.5vw, 19px);
+  font-weight: 700;
+  color: #ffd875;
+}
 
 .consultationFee {
   display: flex;

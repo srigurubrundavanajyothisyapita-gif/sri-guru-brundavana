@@ -6,7 +6,7 @@ import { Welcome } from '@/components/welcome'
 import { AddressBar } from '@/components/address-bar'
 import Header from '@/components/header'
 import { Brand, WA } from '@/components/brand'
-import { locales, siteRoot, business, phone, whatsapp, mapEmbed, mapSearch } from '@/lib/business'
+import { locales, siteRoot, business, phone, whatsapp, mapEmbed, mapSearch, branches } from '@/lib/business'
 import { services } from '@/content/services'
 import { pages, routes, ui } from '@/content/ui'
 export function generateStaticParams() {
@@ -29,6 +29,41 @@ export default async function Layout({
         <Welcome l={l} />
         <Header l={l} items={services.map((s) => ({ slug: s.slug, name: s.name[l] }))} />
         <main id="main">{children}</main>
+        <section
+          className="branchesBand"
+          aria-label={l === 'en' ? 'Our Branches' : 'మా శాఖలు'}
+        >
+          <div className="wrap branchesInner">
+            <div className="mainBranchPill">
+              <strong>{l === 'en' ? 'Main Branch :' : 'ప్రధాన శాఖ :'}</strong>{' '}
+              <span>{business.city[l]}</span>
+            </div>
+            <p className="branchList">
+              <strong className="branchesLabel">
+                {l === 'en' ? 'Our Branches :' : 'మా శాఖలు :'}
+              </strong>{' '}
+              {branches.map((branch, i) => (
+                <span key={branch.en}>
+                  {i > 0 && (
+                    <span className="branchSep" aria-hidden="true">
+                      {' '}
+                      |{' '}
+                    </span>
+                  )}
+                  {branch[l]}
+                </span>
+              ))}
+            </p>
+            <a className="branchesPhone" href={phone}>
+              6366888444
+            </a>
+            <p className="branchesNote">
+              {l === 'en'
+                ? 'All Branches Available & Online Services'
+                : 'అన్ని శాఖలు అందుబాటులో ఉన్నాయి & ఆన్‌లైన్ సేవలు'}
+            </p>
+          </div>
+        </section>
         <footer className="wrap">
           <div className="footerVisit">
             <div>

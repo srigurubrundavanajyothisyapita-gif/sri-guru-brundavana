@@ -50,3 +50,23 @@ export const localized = (date: string, l: Lang) =>
     timeZone: business.timeZone,
     dateStyle: 'long',
   })
+
+export const branches = [
+  pair('Ongole', 'ఒంగోలు'),
+  pair('Tirupati', 'తిరుపతి'),
+  pair('Visakhapatnam', 'విశాఖపట్నం'),
+  pair('Vijayawada', 'విజయవాడ'),
+  pair('Rajamundry', 'రాజమండ్రి'),
+  pair('Guntur', 'గుంటూరు'),
+  pair('Kakinada', 'కాకినాడ'),
+  pair('Krishna', 'కృష్ణా'),
+  pair('Bhimavaram', 'భీమవరం'),
+  pair('Vizayanagaram', 'విజయనగరం'),
+  pair('Anatapur', 'అనంతపురం'),
+  pair('Mahaboob Nagar', 'మహబూబ్ నగర్'),
+  pair('East Godavari', 'తూర్పు గోదావరి'),
+  pair('West Godavari', 'పశ్చిమ గోదావరి'),
+  pair('Chennai', 'చెన్నై'),
+  pair('Banglore', 'బెంగళూరు'),
+  pair('Mumbai', 'ముంబై'),
+] as const
